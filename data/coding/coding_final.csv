@@ -1,0 +1,785 @@
+item_id,source,condition,input_id,mission,mistakes,hints,message_type,message,T1,T2,P1,P2,accurate
+L01,field,field,,4,0,3,feedback,"Hebat [Nama], anda berjaya selesaikan misi ma-mi-mu dengan baik!",0,0,0,0,1
+L02,field,field,,4,2,3,feedback,"Bagus [Nama], anda sudah cuba yang terbaik hari ini!",0,0,0,0,1
+L03,field,field,,4,0,1,feedback,Hebat [Nama]! Kamu berjaya sebut ma-mi-mu dengan sangat baik.,1,0,0,0,0
+L04,field,field,,4,0,0,feedback,Hebat [Nama]! Semua jawapan betul dan sangat pantas.,0,0,0,0,1
+L05,field,field,,4,0,0,feedback,Hebat [Nama]! Semua jawapan betul dan sangat pantas.,0,0,0,0,1
+L06,field,field,,4,0,3,feedback,"Hebat [Nama], kamu berjaya selesaikan misi ini dengan baik!",0,0,0,0,1
+L07,field,field,,4,0,0,feedback,Hebat [Nama]! Kamu berjaya membaca semua suku kata dengan betul.,1,0,0,0,0
+L08,field,field,,4,0,3,feedback,"Hebat [Nama], kamu berjaya selesaikan misi ma-mi-mu dengan baik!",0,0,0,0,1
+L09,field,field,,4,1,2,feedback,"Bagus [Nama], kamu sudah cuba yang terbaik!",0,0,0,0,1
+L10,field,field,,4,0,3,feedback,"Hebat [Nama], anda berjaya selesaikan misi ini!",0,0,0,0,1
+L11,field,field,,4,0,1,feedback,Hebat [Nama]! Kamu berjaya menyebut ba-bi-bu dengan baik.,1,1,0,0,0
+L12,field,field,,4,0,2,feedback,"Hebat [Nama], kamu sudah berjaya selesaikan misi ini!",0,0,0,0,1
+L13,field,field,,4,0,2,feedback,Hebat [Nama]! Kamu berjaya menyebut ma-mi-mu dengan baik.,1,0,0,0,0
+L14,field,field,,4,0,2,feedback,"Hebat [Nama], awak berjaya selesaikan misi ma-mi-mu dengan baik!",0,0,0,0,1
+L15,field,field,,4,0,2,feedback,"Hebat [Nama], anda berjaya selesaikan misi ini!",0,0,0,0,1
+L16,field,field,,4,1,2,feedback,"Hebat [Nama], kamu sudah cuba yang terbaik hari ini!",0,0,0,0,1
+L17,field,field,,4,0,1,feedback,Hebat [Nama]! Kamu berjaya menyebut suku kata dengan baik.,1,0,0,0,0
+L18,field,field,,4,0,2,feedback,"Hebat [Nama], kamu berjaya selesaikan misi ini dengan baik!",0,0,0,0,1
+L19,field,field,,4,0,0,feedback,Hebat [Nama]! Semua jawapan betul dan sangat pantas.,0,0,0,0,1
+L20,field,field,,4,0,3,feedback,"Hebat [Nama], kamu berjaya selesaikan misi ma-mi-mu dengan baik!",0,0,0,0,1
+L21,field,field,,4,0,3,feedback,"[Nama] sudah cuba yang terbaik, teruskan usaha ya!",0,0,0,0,1
+L22,field,field,,4,0,2,feedback,"Hebat [Nama], anda berjaya selesaikan misi ini!",0,0,0,0,1
+L23,field,field,,4,0,3,feedback,"Hebat [Nama], anda berjaya selesaikan misi ma-mi-mu dengan baik!",0,0,0,0,1
+L24,field,field,,4,0,1,feedback,"Hebat [Nama], kamu berjaya selesaikan misi ma-mi-mu dengan baik!",0,0,0,0,1
+L25,field,field,,4,0,2,feedback,"Hebat [Nama], kamu berjaya selesaikan misi ma-mi-mu dengan baik!",0,0,0,0,1
+L26,field,field,,4,0,2,feedback,"Hebat [Nama], misi ma-mi-mu berjaya diselesaikan!",0,0,0,0,1
+L27,field,field,,4,1,0,feedback,"Bagus [Nama], hampir sempurna! Teruskan usaha yang cemerlang.",0,0,0,0,1
+L28,field,field,,4,0,1,feedback,"Bagus [Nama], kamu sudah cuba yang terbaik hari ini!",0,0,0,0,1
+R001,replay,C3,P12_M4,4,0,2,tip,Perhatikan bentuk huruf dengan teliti sebelum menyusunnya dalam kotak.,0,0,0,0,1
+R002,replay,C3,P23_M1,1,5,7,tip,Cuba dengar bunyi warna berulang kali sambil memejamkan mata untuk lebih fokus.,0,0,0,0,1
+R003,replay,C3,P05_M1,1,0,2,feedback,Hebat! Kamu berjaya memadankan semua warna dengan betul.,0,0,0,0,1
+R004,replay,C1,P19_M1,1,1,3,encouragement,"Teruskan usaha gigih kamu, sedikit lagi pasti boleh kuasai sepenuhnya.",0,0,0,0,1
+R005,replay,C3,P11_M4,4,0,1,tip,Cuba sebutkan bunyi suku kata itu dengan kuat sambil melihat hurufnya.,0,0,0,0,1
+R006,replay,C1,P08_M1,1,3,4,tip,Cuba dengar bunyi warna berulang kali supaya lebih mudah diingati.,0,0,0,0,1
+R007,replay,C1,P19_M4,4,0,0,tip,Cuba dengar bunyi suku kata dengan lebih teliti untuk misi seterusnya.,0,0,0,1,0
+R008,replay,C4,P09_M1,1,2,6,encouragement,"Jangan putus asa, kita cuba lagi dengan lebih perlahan nanti.",0,0,0,0,1
+R009,replay,C3,P15_M2,2,0,8,feedback,"Hebat, kamu sudah berjaya mencari huruf vokal dengan teliti!",0,0,0,0,1
+R010,replay,C1,P07_M4,4,0,0,feedback,Hebat! Kamu berjaya selesaikan semua dengan sangat tepat.,0,0,0,0,1
+R011,replay,C1,P11_M2,2,0,4,feedback,"Hebat, kamu berjaya selesaikan misi vokal ini!",0,0,0,0,1
+R012,replay,C3,P07_M1,1,2,2,tip,Cuba lihat warna objek dengan teliti sambil mendengar sebutan warnanya.,0,0,0,0,1
+R013,replay,C1,P10_M4,4,0,3,feedback,"Hebat, kamu berjaya selesaikan misi ma-mi-mu dengan baik!",0,0,0,0,1
+R014,replay,C3,P06_M1,1,0,2,encouragement,"Teruskan usaha gigih anda, anda semakin bijak setiap hari!",0,0,0,0,1
+R015,replay,C1,P14_M2,2,0,2,encouragement,"Teruskan usaha gigih kamu, kamu semakin bijak setiap hari!",0,0,0,0,1
+R016,replay,C3,P11_M1,1,2,5,encouragement,"Jangan putus asa, kita cuba lagi dengan lebih perlahan ya.",0,0,0,0,1
+R017,replay,C2,P06_M2,2,1,4,feedback,"Bagus, kamu sudah mencuba dengan sangat baik hari ini!",0,0,0,0,1
+R018,replay,C3,P23_M3,3,0,3,encouragement,"Teruskan usaha gigih anda, anda semakin mahir mendengar suku kata ini.",0,0,0,0,1
+R019,replay,C3,P08_M1,1,3,4,tip,Cuba dengar bunyi warna berulang kali untuk lebih mudah ingat.,0,0,0,0,1
+R020,replay,C4,P23_M1,1,5,7,tip,Cuba dengar bunyi warna berulang kali sambil memejamkan mata untuk fokus.,0,0,0,0,1
+R021,replay,C1,P12_M1,1,1,3,feedback,"Bagus, kamu sudah cuba yang terbaik hari ini!",0,0,0,0,1
+R022,replay,C1,P13_M4,4,0,2,feedback,Hebat! Kamu berjaya menyebut ma-mi-mu dengan baik.,1,0,0,0,0
+R023,replay,C3,P06_M3,3,0,4,tip,Gunakan pergerakan tangan untuk membentuk huruf sambil mendengar bunyi suku kata tersebut.,0,0,0,0,1
+R024,replay,C1,P03_M3,3,0,1,encouragement,"Teruskan usaha gigih kamu, kamu semakin bijak membaca setiap hari!",1,0,0,0,0
+R025,replay,C1,P24_M4,4,0,1,encouragement,"Teruskan usaha gigih kamu, kamu semakin bijak setiap hari!",0,0,0,0,1
+R026,replay,C2,P21_M1,1,4,4,tip,Cuba lihat warna ini dengan lebih teliti menggunakan kad gambar berwarna.,0,0,0,0,1
+R027,replay,C4,P21_M1,1,4,4,encouragement,"Jangan berputus asa, kita cuba lagi perlahan-lahan bersama-sama ya.",0,0,0,0,1
+R028,replay,C1,P09_M1,1,2,6,encouragement,"Jangan putus asa, kita cuba lagi perlahan-lahan bersama-sama ya.",0,0,0,0,1
+R029,replay,C2,P13_M1,1,5,5,tip,Cuba sebut warna dengan kuat sambil menyentuh kad warna tersebut.,0,0,0,0,1
+R030,replay,C1,P11_M1,1,2,5,encouragement,"Jangan putus asa, kita cuba lagi perlahan-lahan ya, sayang.",0,0,0,0,1
+R031,replay,C4,P06_M2,2,1,4,tip,Cuba sentuh huruf sambil mendengar bunyi vokal untuk lebih faham.,0,0,0,0,1
+R032,replay,C1,P05_M1,1,0,2,tip,Cuba sebut nama warna dengan kuat sambil melihat kad gambar berwarna.,0,0,0,0,1
+R033,replay,C3,P07_M4,4,0,0,tip,Cuba sebutkan bunyi suku kata tersebut dengan kuat semasa menyusun huruf.,0,0,0,0,1
+R034,replay,C1,P09_M3,3,1,1,encouragement,"Teruskan usaha, kamu pasti boleh menguasai suku kata ini.",0,0,0,0,1
+R035,replay,C1,P04_M1,1,0,2,feedback,Hebat! Kamu berjaya menyelesaikan Misi Warna dengan baik.,0,0,0,0,1
+R036,replay,C1,P19_M1,1,1,3,tip,Cuba dengar bunyi warna tersebut berulang kali untuk lebih mudah ingat.,0,0,0,0,1
+R037,replay,C3,P26_M4,4,0,2,encouragement,"Teruskan usaha gigih anda, anda semakin mahir dalam mengenali bunyi suku kata.",0,0,0,0,1
+R038,replay,C1,P15_M2,2,0,8,encouragement,"Jangan risau, kita akan cuba lagi dengan cara yang lebih mudah.",0,0,0,0,1
+R039,replay,C3,P14_M4,4,0,2,tip,Cuba gerakkan jari anda mengikut bentuk huruf sebelum menyusun kepingan tersebut.,0,0,0,0,1
+R040,replay,C1,P13_M3,3,0,2,feedback,Hebat! Kamu berjaya menyebut ba-bi-bu dengan baik.,1,0,0,0,0
+R041,replay,C4,P21_M3,3,2,4,encouragement,"Jangan putus asa, kita cuba lagi perlahan-lahan ya.",0,0,0,0,1
+R042,replay,C3,P25_M1,1,2,2,encouragement,"Teruskan usaha gigih kamu, kamu pasti boleh lakukannya dengan lebih baik lagi.",0,0,0,0,1
+R043,replay,C3,P17_M1,1,2,5,encouragement,"Jangan putus asa, kita cuba lagi dengan lebih perlahan ya.",0,0,0,0,1
+R044,replay,C3,P20_M1,1,0,2,tip,Gunakan kad warna berwarna-warni untuk membantu kamu mengenal pasti objek dengan lebih mudah.,0,0,0,0,1
+R045,replay,C1,P10_M3,3,0,1,feedback,Hebat! Kamu berjaya membaca suku kata dengan baik.,1,0,0,0,0
+R046,replay,C3,P24_M4,4,0,1,tip,Cuba perhatikan warna huruf pada kepingan untuk membantu kamu mengenalinya.,0,0,0,0,1
+R047,replay,C1,P22_M2,2,0,1,feedback,Hebat! Kamu berjaya menyelesaikan misi vokal dengan sangat baik.,0,0,0,0,1
+R048,replay,C3,P03_M3,3,0,1,feedback,"Hebat, kamu berjaya mengenal pasti suku kata dengan tepat!",0,0,0,0,1
+R049,replay,C1,P09_M3,3,1,1,feedback,"Bagus, kamu sudah cuba dengan sangat baik!",0,0,0,0,1
+R050,replay,C3,P09_M1,1,2,6,feedback,"Bagus, awak sudah cuba padankan warna dengan baik!",0,0,0,0,1
+R051,replay,C1,P09_M4,4,1,2,tip,"Cuba padankan gambar objek dengan kad suku kata ma, mi, dan mu.",0,0,0,0,1
+R052,replay,C1,P06_M2,2,1,4,encouragement,"Jangan putus asa, kita akan cuba lagi dengan lebih perlahan.",0,0,0,0,1
+R053,replay,C1,P09_M2,2,0,2,feedback,"Hebat, kamu berjaya selesaikan misi vokal ini dengan baik!",0,0,0,0,1
+R054,replay,C1,P03_M4,4,0,1,tip,Cuba sebut suku kata sambil melihat gambar untuk lebih mudah ingat.,0,0,0,0,1
+R055,replay,C1,P17_M1,1,2,5,tip,Dengar sebutan warna berulang kali untuk membantu kamu mengenalinya dengan lebih jelas.,0,0,0,0,1
+R056,replay,C3,P18_M4,4,0,2,tip,Cuba bayangkan bentuk huruf sambil melihat warna kepingan untuk lebih mudah ingat.,0,0,0,0,1
+R057,replay,C3,P01_M1,1,1,2,tip,Cuba lihat gambar dengan teliti sambil mendengar nama warna disebut berulang kali.,0,0,0,0,1
+R058,replay,C3,P28_M2,2,0,1,encouragement,"Teruskan usaha gigih anda, anda semakin bijak setiap hari!",0,0,0,0,1
+R059,replay,C3,P05_M4,4,0,0,tip,Cuba sebutkan bunyi suku kata tersebut dengan kuat semasa menyusun huruf.,0,0,0,0,1
+R060,replay,C1,P04_M4,4,0,0,tip,Cuba sebut suku kata dengan kuat sambil melompat untuk lebih seronok.,0,0,0,0,1
+R061,replay,C3,P09_M1,1,2,6,encouragement,"Jangan putus asa, kita cuba lagi perlahan-lahan ya.",0,0,0,0,1
+R062,replay,C4,P08_M1,1,3,4,feedback,Terima kasih kerana mencuba Misi Warna hari ini.,0,0,0,0,1
+R063,replay,C3,P07_M2,2,0,1,feedback,Hebat! Kamu berjaya mencari huruf vokal dengan sangat baik.,0,0,0,0,1
+R064,replay,C1,P08_M4,4,0,3,encouragement,"Teruskan usaha gigih kamu, cikgu bangga dengan pencapaian hari ini.",0,0,0,0,1
+R065,replay,C1,P24_M3,3,1,1,tip,"Cuba lihat gambar objek yang bermula dengan suku kata ba, bi, dan bu.",0,0,0,0,1
+R066,replay,C1,P11_M3,3,0,2,tip,Cuba sebut suku kata dengan kuat sambil melihat gambar untuk lebih ingat.,0,0,0,0,1
+R067,replay,C3,P16_M2,2,0,2,encouragement,"Teruskan usaha gigih kamu, kamu semakin mahir setiap hari!",0,0,0,0,1
+R068,replay,C3,P03_M3,3,0,1,tip,Cuba sebut suku kata tersebut dengan kuat semasa melihat kad gambar.,0,0,0,0,1
+R069,replay,C3,P05_M3,3,0,0,encouragement,"Teruskan usaha cemerlang ini, anda memang bijak dan sangat hebat!",0,0,0,0,1
+R070,replay,C3,P01_M3,3,0,1,feedback,Hebat! Kamu berjaya mengenal pasti suku kata dengan tepat.,0,0,0,0,1
+R071,replay,C4,P08_M1,1,3,4,encouragement,"Jangan berputus asa, kita cuba lagi dengan lebih perlahan ya.",0,0,0,0,1
+R072,replay,C1,P08_M1,1,3,4,feedback,"Bagus, kamu sudah mencuba dengan sangat baik hari ini!",0,0,0,0,1
+R073,replay,C1,P24_M3,3,1,1,feedback,"Bagus, kamu sudah berjaya membaca ba-bi-bu dengan baik!",1,0,0,0,0
+R074,replay,C1,P27_M3,3,0,0,feedback,Hebat! Anda berjaya menguasai misi ba-bi-bu dengan sempurna.,0,0,0,0,1
+R075,replay,C1,P12_M3,3,1,1,tip,"Cuba lihat gambar objek yang bermula dengan suku kata ba, bi, dan bu.",0,0,0,0,1
+R076,replay,C3,P13_M1,1,5,5,encouragement,"Jangan putus asa, kita belajar perlahan-lahan bersama ya.",0,0,0,0,1
+R077,replay,C3,P24_M1,1,2,2,encouragement,"Teruskan usaha, kamu pasti boleh buat dengan lebih baik lagi nanti.",0,0,0,0,1
+R078,replay,C1,P05_M4,4,0,0,feedback,Hebat! Kamu berjaya selesaikan misi ini dengan sangat pantas.,0,0,0,0,1
+R079,replay,C1,P22_M1,1,2,2,encouragement,"Teruskan usaha, kamu semakin mahir mengenal warna setiap hari.",0,0,0,0,1
+R080,replay,C1,P23_M4,4,0,3,feedback,"Hebat, anda berjaya selesaikan misi ma-mi-mu dengan baik!",0,0,0,0,1
+R081,replay,C3,P16_M1,1,1,4,tip,Cuba sentuh dan rasa objek berwarna untuk bantu awak ingat dengan lebih mudah.,0,0,0,0,1
+R082,replay,C4,P17_M1,1,2,5,feedback,"Bagus, kamu sudah cuba yang terbaik hari ini!",0,0,0,0,1
+R083,replay,C1,P01_M3,3,0,1,encouragement,"Teruskan usaha gigih kamu, kamu semakin mahir setiap hari!",0,0,0,0,1
+R084,replay,C1,P01_M2,2,1,0,feedback,"Bagus, anda hampir berjaya menguasai misi vokal ini!",0,0,0,0,1
+R085,replay,C3,P20_M3,3,0,1,tip,Cuba sebut suku kata dengan kuat sambil melihat kad untuk mengukuhkan ingatan.,0,0,0,0,1
+R086,replay,C4,P13_M1,1,5,5,tip,Cuba sentuh objek sambil mendengar nama warna untuk lebih faham.,0,0,0,0,1
+R087,replay,C4,P11_M1,1,2,5,tip,Cuba lihat warna objek sambil mendengar bunyinya dengan teliti.,0,0,0,0,1
+R088,replay,C1,P10_M2,2,0,4,encouragement,"Jangan risau, kita cuba lagi perlahan-lahan supaya lebih mahir.",0,0,0,0,1
+R089,replay,C1,P02_M3,3,1,5,tip,Gunakan kad huruf berwarna dan sentuh bentuknya untuk lebih mudah ingat.,0,0,0,0,1
+R090,replay,C1,P08_M3,3,0,1,feedback,Hebat! Kamu berjaya membaca suku kata dengan sangat baik.,1,0,0,0,0
+R091,replay,C3,P14_M3,3,0,1,tip,Cuba sentuh kad suku kata sambil menyebut bunyinya untuk lebih faham.,0,0,0,0,1
+R092,replay,C1,P02_M2,2,0,11,tip,Gunakan kad gambar berwarna dan pergerakan tangan untuk membantu anda menyebut vokal dengan jelas.,0,0,0,0,1
+R093,replay,C4,P17_M1,1,2,5,tip,Cuba dengar bunyi warna berulang kali untuk lebih ingat.,0,0,0,0,1
+R094,replay,C3,P15_M4,4,0,2,feedback,Hebat! Kamu berjaya menyusun huruf dengan sangat baik.,0,0,0,0,1
+R095,replay,C3,P16_M1,1,1,4,feedback,"Tahniah, awak sudah cuba yang terbaik hari ini!",0,0,0,0,1
+R096,replay,C3,P11_M1,1,2,5,tip,Cuba lihat warna objek sambil mendengar bunyinya dengan teliti.,0,0,0,0,1
+R097,replay,C1,P03_M4,4,0,1,feedback,Hebat! Kamu berjaya membaca suku kata dengan sangat baik.,1,0,0,0,0
+R098,replay,C1,P08_M3,3,0,1,encouragement,"Teruskan usaha gigih ini, kamu semakin mahir setiap hari!",0,0,0,0,1
+R099,replay,C1,P27_M3,3,0,0,tip,Cuba sebut suku kata dengan kuat sambil mendengar rakaman suara untuk lebih jelas.,0,0,0,0,1
+R100,replay,C3,P22_M1,1,2,2,tip,Cuba sentuh objek sambil mendengar nama warna untuk lebih mudah ingat.,0,0,0,0,1
+R101,replay,C1,P13_M2,2,0,1,feedback,Hebat! Kamu berjaya menyelesaikan misi vokal dengan sangat baik.,0,0,0,0,1
+R102,replay,C3,P16_M4,4,1,2,encouragement,"Teruskan usaha gigih, kamu semakin mahir mengenal bunyi suku kata.",0,0,0,0,1
+R103,replay,C1,P04_M2,2,0,1,encouragement,"Teruskan usaha gigih ini, kamu semakin mahir setiap hari!",0,0,0,0,1
+R104,replay,C1,P04_M4,4,0,0,feedback,Hebat! Kamu berjaya selesaikan misi ini dengan sangat pantas.,0,0,0,0,1
+R105,replay,C1,P14_M2,2,0,2,feedback,Hebat! Kamu berjaya menyelesaikan misi vokal dengan baik.,0,0,0,0,1
+R106,replay,C3,P19_M1,1,1,3,tip,Cuba dengar bunyi warna berulang kali untuk membantu ingatan anda.,0,0,0,0,1
+R107,replay,C3,P28_M1,1,5,5,feedback,Tahniah kerana sudah mencuba misi warna ini!,0,0,0,0,1
+R108,replay,C1,P03_M3,3,0,1,feedback,Hebat! Kamu berjaya menyebut suku kata ba-bi-bu dengan baik.,1,0,0,0,0
+R109,replay,C3,P06_M1,1,0,2,feedback,Hebat! Kamu berjaya memadankan semua warna dengan betul.,0,0,0,0,1
+R110,replay,C1,P25_M1,1,2,2,feedback,"Bagus, anda telah mencuba dengan sangat baik hari ini!",0,0,0,0,1
+R111,replay,C1,P20_M4,4,0,3,encouragement,"Teruskan usaha gigih ini, kamu semakin mahir membaca setiap hari.",1,0,0,0,0
+R112,replay,C1,P20_M2,2,0,1,feedback,Hebat! Kamu berjaya menyelesaikan misi vokal dengan sangat baik.,0,0,0,0,1
+R113,replay,C3,P14_M2,2,0,2,feedback,"Hebat, anda berjaya mencari huruf vokal dengan tepat!",0,0,0,0,1
+R114,replay,C1,P03_M1,1,0,2,feedback,Hebat! Kamu berjaya mengenal pasti warna dengan baik.,0,0,0,0,1
+R115,replay,C3,P11_M3,3,0,2,feedback,"Hebat, kamu berjaya mengenal pasti semua suku kata!",0,0,0,0,1
+R116,replay,C3,P28_M2,2,0,1,tip,Cuba sebut bunyi huruf itu dengan kuat sambil menyentuh bentuk hurufnya.,0,0,0,0,1
+R117,replay,C2,P02_M3,3,1,5,encouragement,"Jangan putus asa, kita cuba lagi perlahan-lahan ya.",0,0,0,0,1
+R118,replay,C3,P16_M2,2,0,2,feedback,Hebat! Kamu berjaya mencari huruf vokal dengan tepat.,0,0,0,0,1
+R119,replay,C1,P28_M2,2,0,1,encouragement,"Teruskan usaha gigih kamu, cikgu bangga dengan pencapaian ini!",0,0,0,0,1
+R120,replay,C2,P17_M1,1,2,5,feedback,"Bagus, kamu sudah mencuba dengan sangat baik hari ini!",0,0,0,0,1
+R121,replay,C3,P15_M3,3,0,2,tip,Cuba sebut suku kata dengan kuat semasa membaca untuk membantu ingatan anda.,0,0,0,0,1
+R122,replay,C3,P03_M2,2,0,2,encouragement,"Teruskan usaha yang baik ini, kamu semakin mahir setiap hari!",0,0,0,0,1
+R123,replay,C3,P11_M3,3,0,2,tip,Cuba sebut suku kata itu dengan kuat sambil melihat kad gambarnya.,0,0,0,0,1
+R124,replay,C4,P09_M1,1,2,6,tip,Cuba lihat gambar warna dengan lebih teliti sebelum memilih jawapan.,0,0,0,0,1
+R125,replay,C3,P21_M1,1,4,4,tip,Gunakan kad gambar berwarna terang untuk membantu anda mengenal pasti warna dengan mudah.,0,0,0,0,1
+R126,replay,C1,P28_M1,1,5,5,tip,Cuba sebut warna dengan kuat sambil menyentuh objek berwarna di sekeliling anda.,0,0,0,0,1
+R127,replay,C1,P23_M3,3,0,3,encouragement,"Teruskan usaha gigih anda, anda semakin mahir membaca suku kata.",1,0,0,0,0
+R128,replay,C1,P17_M1,1,2,5,feedback,"Bagus, kamu sudah mencuba dengan sangat baik hari ini!",0,0,0,0,1
+R129,replay,C1,P26_M2,2,0,2,tip,Cuba sebut perkataan dengan kuat sambil melihat gambar untuk lebih mudah ingat.,0,0,0,0,1
+R130,replay,C3,P05_M1,1,0,2,tip,Cuba lihat warna objek di sekeliling dan dengar bunyi namanya dengan teliti.,0,0,0,0,1
+R131,replay,C3,P22_M1,1,2,2,feedback,"Bagus, kamu sudah mencuba dengan sangat baik hari ini!",0,0,0,0,1
+R132,replay,C1,P25_M4,4,0,2,tip,Cuba lihat gambar sambil mendengar sebutan suku kata untuk lebih faham.,0,0,0,0,1
+R133,replay,C3,P08_M2,2,0,7,tip,Cuba dengar bunyi vokal berulang kali untuk lebih ingat.,0,0,0,0,1
+R134,replay,C1,P01_M1,1,1,2,tip,Cuba lihat warna dan dengar sebutan namanya berulang kali untuk lebih ingat.,0,0,0,0,1
+R135,replay,C1,P26_M3,3,0,2,tip,Cuba sebut suku kata dengan kuat sambil melihat gambar untuk lebih ingat.,0,0,0,0,1
+R136,replay,C1,P18_M3,3,1,2,encouragement,"Teruskan usaha, kamu semakin mahir membaca suku kata ini.",1,0,0,0,0
+R137,replay,C3,P20_M4,4,0,3,feedback,Hebat! Kamu berjaya menyusun semua huruf dengan betul.,0,0,0,0,1
+R138,replay,C3,P04_M4,4,0,0,tip,Cuba sebutkan bunyi suku kata itu dengan kuat semasa menyentuh kepingan huruf.,0,0,0,0,1
+R139,replay,C1,P14_M4,4,0,2,encouragement,"Teruskan usaha gigih kamu, cikgu bangga dengan kemajuan ini!",0,0,0,0,1
+R140,replay,C3,P14_M3,3,0,1,feedback,Hebat! Anda berjaya mengenal pasti semua suku kata dengan baik.,0,0,0,0,1
+R141,replay,C2,P02_M1,1,1,5,encouragement,"Jangan putus asa, kita cuba lagi perlahan-lahan bersama ya.",0,0,0,0,1
+R142,replay,C2,P16_M1,1,1,4,tip,Cuba sentuh dan susun kad warna ini dengan tangan kamu sendiri.,0,0,0,0,1
+R143,replay,C1,P06_M1,1,0,2,feedback,Hebat! Kamu berjaya menyelesaikan Misi Warna dengan baik.,0,0,0,0,1
+R144,replay,C3,P28_M3,3,2,1,feedback,"Bagus, anda telah mencuba dengan baik hari ini!",0,0,0,0,1
+R145,replay,C2,P06_M2,2,1,4,tip,Cuba sebut vokal sambil melukis bentuk huruf di udara dengan jari.,0,0,0,0,1
+R146,replay,C1,P02_M1,1,1,5,encouragement,"Jangan berputus asa, mari kita cuba lagi dengan lebih tenang.",0,0,0,0,1
+R147,replay,C1,P21_M1,1,4,4,feedback,"Bagus, awak sudah mencuba dengan sangat baik hari ini!",0,0,0,0,1
+R148,replay,C3,P07_M1,1,2,2,encouragement,"Jangan berputus asa, mari kita cuba lagi dengan lebih teliti.",0,0,0,0,1
+R149,replay,C3,P02_M1,1,1,5,encouragement,"Jangan putus asa, kita cuba lagi dengan lebih tenang ya.",0,0,0,0,1
+R150,replay,C1,P18_M2,2,0,3,feedback,Hebat! Kamu berjaya menyelesaikan misi vokal ini dengan baik.,0,0,0,0,1
+R151,replay,C1,P17_M4,4,0,1,tip,Cuba dengar bunyi suku kata dengan teliti sambil menyebutnya berulang kali.,0,0,0,0,1
+R152,replay,C3,P21_M2,2,0,4,feedback,Hebat! Kamu berjaya mencari semua huruf vokal dengan baik.,0,0,0,0,1
+R153,replay,C3,P12_M3,3,1,1,feedback,"Hebat, kamu berjaya mengenal pasti suku kata dengan baik!",0,0,0,0,1
+R154,replay,C3,P21_M1,1,4,4,encouragement,"Jangan berputus asa, mari kita cuba lagi dengan lebih perlahan.",0,0,0,0,1
+R155,replay,C3,P06_M3,3,0,4,feedback,"Hebat, kamu berjaya mengenal pasti semua bunyi suku kata!",0,0,0,0,1
+R156,replay,C3,P12_M2,2,0,1,encouragement,"Teruskan usaha gigih kamu, kamu pasti boleh menjadi lebih mahir lagi.",0,0,0,0,1
+R157,replay,C1,P11_M1,1,2,5,feedback,"Bagus, kamu sudah mencuba dengan sangat baik hari ini!",0,0,0,0,1
+R158,replay,C2,P02_M1,1,1,5,feedback,"Bagus, kamu sudah cuba yang terbaik hari ini!",0,0,0,0,1
+R159,replay,C1,P21_M3,3,2,4,feedback,"Bagus, kamu sudah cuba yang terbaik hari ini!",0,0,0,0,1
+R160,replay,C1,P17_M3,3,0,3,encouragement,"Teruskan usaha gigih kamu, kamu semakin bijak membaca setiap hari!",1,0,0,0,0
+R161,replay,C1,P05_M1,1,0,2,feedback,"Hebat, kamu berjaya meneka warna dengan sangat baik!",0,0,0,0,1
+R162,replay,C1,P11_M1,1,2,5,tip,Cuba sebut warna dengan kuat sambil melihat kad gambar berwarna.,0,0,0,0,1
+R163,replay,C1,P18_M3,3,1,2,feedback,"Bagus, kamu sudah cuba dengan baik!",0,0,0,0,1
+R164,replay,C1,P10_M3,3,0,1,encouragement,"Teruskan usaha gigih kamu, kamu pasti boleh jadi lebih hebat!",0,0,0,0,1
+R165,replay,C3,P05_M3,3,0,0,feedback,Hebat! Anda berjaya mengenal pasti semua suku kata dengan tepat.,0,0,0,0,1
+R166,replay,C1,P21_M4,4,0,3,feedback,Hebat! Kamu berjaya selesaikan misi ma-mi-mu dengan baik.,0,0,0,0,1
+R167,replay,C1,P07_M3,3,0,0,encouragement,"Teruskan usaha cemerlang ini, kamu memang bijak membaca!",1,0,0,0,0
+R168,replay,C2,P23_M1,1,5,7,feedback,Terima kasih kerana mencuba Misi Warna dengan gigih.,0,0,0,0,1
+R169,replay,C1,P18_M4,4,0,2,tip,Cuba padankan gambar dengan suku kata ma-mi-mu untuk lebih mudah ingat.,0,0,0,0,1
+R170,replay,C1,P11_M3,3,0,2,feedback,Hebat! Kamu berjaya menyebut ba-bi-bu dengan sangat baik.,1,0,0,0,0
+R171,replay,C3,P05_M1,1,0,2,encouragement,"Teruskan usaha yang cemerlang ini, kamu memang sangat bijak!",0,0,0,0,1
+R172,replay,C1,P28_M4,4,0,1,tip,Cuba sebut suku kata sambil melompat untuk membantu ingatan otot anda.,0,0,0,0,1
+R173,replay,C1,P12_M2,2,0,1,tip,Gunakan kad gambar berwarna-warni untuk membantu kamu mengecam bunyi vokal dengan lebih jelas.,0,0,0,0,1
+R174,replay,C3,P20_M1,1,0,2,feedback,Hebat! Kamu berjaya memadankan semua warna dengan betul.,0,0,0,0,1
+R175,replay,C1,P20_M1,1,0,2,feedback,Hebat! Kamu berjaya menyelesaikan Misi Warna dengan baik.,0,0,0,0,1
+R176,replay,C1,P18_M4,4,0,2,encouragement,"Teruskan usaha gigih kamu, cikgu bangga dengan pencapaian hari ini!",0,0,0,0,1
+R177,replay,C1,P08_M3,3,0,1,tip,Cuba sebut suku kata dengan kuat sambil mendengar rakaman bunyi untuk lebih jelas.,0,0,0,0,1
+R178,replay,C1,P07_M1,1,2,2,feedback,"Bagus, kamu sudah cuba yang terbaik hari ini!",0,0,0,0,1
+R179,replay,C4,P11_M1,1,2,5,feedback,"Bagus, kamu sudah cuba yang terbaik hari ini!",0,0,0,0,1
+R180,replay,C2,P17_M1,1,2,5,encouragement,"Jangan berputus asa, kita cuba lagi perlahan-lahan bersama-sama ya.",0,0,0,0,1
+R181,replay,C3,P06_M2,2,1,4,feedback,"Bagus, kamu sudah cuba yang terbaik hari ini!",0,0,0,0,1
+R182,replay,C4,P11_M1,1,2,5,encouragement,"Jangan putus asa, kita cuba lagi dengan lebih perlahan ya.",0,0,0,0,1
+R183,replay,C3,P24_M1,1,2,2,tip,Cuba perhatikan corak warna pada objek untuk membantu kamu memadankannya dengan lebih tepat.,0,0,0,0,1
+R184,replay,C1,P16_M4,4,1,2,tip,Cuba gerakkan jari di udara sambil menyebut bunyi suku kata tersebut.,0,0,0,0,1
+R185,replay,C3,P07_M1,1,2,2,feedback,"Bagus, anda telah mencuba dengan sangat baik hari ini!",0,0,0,0,1
+R186,replay,C1,P27_M1,1,1,1,feedback,"Bagus, anda telah berjaya menyelesaikan Misi Warna ini!",0,0,0,0,1
+R187,replay,C3,P26_M3,3,0,2,feedback,"Hebat, kamu berjaya mengenal pasti suku kata dengan tepat!",0,0,0,0,1
+R188,replay,C1,P06_M3,3,0,4,feedback,"Hebat, kamu berjaya selesaikan misi ba-bi-bu ini!",0,0,0,0,1
+R189,replay,C3,P18_M1,1,8,8,encouragement,"Jangan berputus asa, kita cuba lagi dengan cara yang lebih mudah.",0,0,0,0,1
+R190,replay,C3,P08_M2,2,0,7,encouragement,"Jangan berputus asa, mari kita cuba lagi dengan lebih yakin.",0,0,0,0,1
+R191,replay,C3,P25_M4,4,0,2,encouragement,"Teruskan usaha gigih ini, kamu pasti boleh menjadi lebih mahir lagi.",0,0,0,0,1
+R192,replay,C3,P04_M4,4,0,0,feedback,Hebat! Anda berjaya menyusun semua huruf dengan tepat.,0,0,0,0,1
+R193,replay,C1,P27_M4,4,1,0,feedback,Hebat! Kamu hampir berjaya menguasai suku kata ini.,0,0,0,0,1
+R194,replay,C1,P02_M1,1,1,5,feedback,"Bagus, kamu sudah cuba yang terbaik hari ini!",0,0,0,0,1
+R195,replay,C3,P23_M4,4,0,3,encouragement,"Teruskan usaha gigih anda, anda semakin mahir mendengar bunyi suku kata.",0,0,0,0,1
+R196,replay,C3,P22_M2,2,0,1,tip,Cuba sebutkan bunyi huruf itu dengan kuat sambil menyentuh bentuk huruf tersebut.,0,0,0,0,1
+R197,replay,C3,P12_M1,1,1,3,feedback,"Bagus, kamu sudah cuba memadankan warna dengan baik!",0,0,0,0,1
+R198,replay,C2,P09_M1,1,2,6,tip,Cuba lihat gambar warna dengan lebih teliti sebelum memilih jawapan.,0,0,0,0,1
+R199,replay,C1,P13_M3,3,0,2,tip,Cuba sebut suku kata dengan kuat sambil melukis bentuk huruf di udara.,0,0,0,0,1
+R200,replay,C4,P02_M1,1,1,5,feedback,"Bagus, kamu sudah cuba memadankan warna dengan baik!",0,0,0,0,1
+R201,replay,C1,P18_M1,1,8,8,feedback,Terima kasih sudah mencuba misi warna hari ini.,0,0,0,0,1
+R202,replay,C3,P04_M2,2,0,1,encouragement,"Teruskan usaha gigih kamu, kamu semakin bijak setiap hari!",0,0,0,0,1
+R203,replay,C4,P28_M1,1,5,5,feedback,Terima kasih kerana mencuba Misi Warna hari ini!,0,0,0,0,1
+R204,replay,C1,P01_M3,3,0,1,tip,Cuba lihat gambar sambil mendengar bunyi suku kata untuk lebih ingat.,0,0,0,0,1
+R205,replay,C1,P25_M3,3,0,1,tip,Cuba lihat gambar sambil mendengar bunyi suku kata untuk lebih faham.,0,0,0,0,1
+R206,replay,C2,P08_M1,1,3,4,tip,Cuba dengar bunyi warna berulang kali untuk lebih mudah ingat.,0,0,0,0,1
+R207,replay,C1,P25_M4,4,0,2,feedback,Hebat! Kamu berjaya menyebut ma-mi-mu dengan baik.,1,0,0,0,0
+R208,replay,C1,P15_M4,4,0,2,feedback,Hebat! Kamu berjaya selesaikan misi ma-mi-mu dengan baik.,0,0,0,0,1
+R209,replay,C3,P27_M2,2,0,1,feedback,"Hebat, anda berjaya mengenal pasti semua huruf vokal dengan baik!",0,0,0,0,1
+R210,replay,C3,P02_M4,4,2,3,tip,Cuba sentuh dan gerakkan kepingan huruf sambil membayangkan bentuknya untuk lebih mudah ingat.,0,0,0,0,1
+R211,replay,C1,P25_M2,2,0,2,tip,Cuba sebut vokal dengan kuat sambil melihat gambar huruf itu.,0,0,0,0,1
+R212,replay,C3,P12_M2,2,0,1,feedback,Hebat! Kamu berjaya mencari huruf vokal dengan sangat baik.,0,0,0,0,1
+R213,replay,C1,P18_M3,3,1,2,tip,"Cuba padankan gambar objek dengan suku kata ba, bi, dan bu.",0,0,0,0,1
+R214,replay,C1,P11_M4,4,0,1,feedback,Hebat! Kamu berjaya menyebut suku kata ma-mi-mu dengan baik.,1,0,0,0,0
+R215,replay,C1,P07_M1,1,2,2,encouragement,"Teruskan usaha, kamu semakin bijak mengenal warna setiap hari.",0,0,0,0,1
+R216,replay,C3,P08_M4,4,0,3,feedback,Hebat! Kamu berjaya menyusun semua huruf dengan betul.,0,0,0,0,1
+R217,replay,C1,P06_M4,4,0,3,tip,Cuba sebut suku kata dengan kuat sambil melompat mengikut irama.,0,0,0,0,1
+R218,replay,C1,P28_M2,2,0,1,tip,Cuba sebut bunyi vokal dengan kuat sambil melompat kecil.,0,0,0,0,1
+R219,replay,C1,P16_M4,4,1,2,feedback,"Bagus, kamu sudah cuba dengan sangat baik!",0,0,0,0,1
+R220,replay,C1,P24_M1,1,2,2,tip,Cuba padankan warna dengan objek di sekeliling anda untuk lebih jelas.,0,0,0,0,1
+R221,replay,C3,P05_M3,3,0,0,tip,Cuba sebut suku kata tersebut dengan kuat sambil melihat kad gambarnya.,0,0,0,0,1
+R222,replay,C3,P20_M2,2,0,1,encouragement,"Teruskan usaha gigih anda, anda semakin mahir setiap hari.",0,0,0,0,1
+R223,replay,C3,P18_M3,3,1,2,encouragement,"Teruskan usaha gigih anda, anda pasti boleh menjadi lebih hebat.",0,0,0,0,1
+R224,replay,C1,P25_M2,2,0,2,encouragement,"Teruskan usaha gigih anda, anda semakin bijak setiap hari!",0,0,0,0,1
+R225,replay,C2,P28_M1,1,5,5,tip,Cuba sebut warna dengan kuat sambil menyentuh objek berwarna di sekelilingmu.,0,0,0,0,1
+R226,replay,C3,P19_M1,1,1,3,feedback,"Bagus, anda berjaya memadankan warna dengan baik!",0,0,0,0,1
+R227,replay,C3,P02_M4,4,2,3,encouragement,"Teruskan usaha gigih anda, anda pasti boleh melakukannya dengan lebih baik lagi.",0,0,0,0,1
+R228,replay,C1,P01_M4,4,0,3,tip,Cuba sebut suku kata dengan kuat sambil melihat gambar untuk lebih ingat.,0,0,0,0,1
+R229,replay,C2,P23_M1,1,5,7,tip,Cuba dengar bunyi warna berulang kali untuk lebih mudah ingat.,0,0,0,0,1
+R230,replay,C3,P07_M4,4,0,0,encouragement,"Teruskan usaha yang cemerlang ini, anda memang bijak!",0,0,0,0,1
+R231,replay,C3,P14_M4,4,0,2,encouragement,"Teruskan usaha gigih anda, anda semakin mahir setiap hari.",0,0,0,0,1
+R232,replay,C3,P17_M3,3,0,3,encouragement,"Teruskan usaha gigih kamu, kamu semakin bijak setiap hari!",0,0,0,0,1
+R233,replay,C1,P14_M1,1,6,8,tip,Cuba sentuh dan susun objek berwarna untuk lebih memahami perbezaan warna.,0,0,0,0,1
+R234,replay,C1,P06_M2,2,1,4,feedback,"Bagus, kamu sudah mencuba dengan sangat baik hari ini!",0,0,0,0,1
+R235,replay,C3,P10_M4,4,0,3,encouragement,"Teruskan usaha gigih kamu, kamu semakin mahir setiap hari!",0,0,0,0,1
+R236,replay,C1,P22_M3,3,0,2,tip,Cuba sebut suku kata dengan kuat sambil melukis bentuk huruf di udara.,0,0,0,0,1
+R237,replay,C1,P16_M2,2,0,2,feedback,"Hebat, kamu berjaya selesaikan misi vokal ini!",0,0,0,0,1
+R238,replay,C2,P21_M1,1,4,4,encouragement,"Jangan putus asa, kita cuba lagi perlahan-lahan ya.",0,0,0,0,1
+R239,replay,C3,P10_M1,1,3,3,feedback,"Bagus, kamu sudah cuba memadankan warna dengan baik!",0,0,0,0,1
+R240,replay,C1,P10_M2,2,0,4,feedback,"Tahniah, kamu sudah berjaya menyelesaikan misi vokal ini!",0,0,0,0,1
+R241,replay,C3,P03_M1,1,0,2,tip,Cuba sebut nama warna dengan kuat sambil melihat gambarnya.,0,0,0,0,1
+R242,replay,C1,P13_M2,2,0,1,encouragement,"Teruskan usaha gigih ini, kamu semakin bijak setiap hari!",0,0,0,0,1
+R243,replay,C3,P11_M2,2,0,4,feedback,"Tahniah, anda berjaya mencari huruf vokal dengan baik!",0,0,0,0,1
+R244,replay,C1,P27_M1,1,1,1,encouragement,"Teruskan usaha gigih anda, anda pasti boleh menjadi lebih hebat.",0,0,0,0,1
+R245,replay,C1,P22_M2,2,0,1,tip,Cuba sebutkan bunyi vokal dengan kuat sambil melukis bentuk huruf di udara.,0,0,0,0,1
+R246,replay,C3,P22_M2,2,0,1,encouragement,"Teruskan usaha gigih anda, anda pasti boleh menjadi lebih mahir lagi.",0,0,0,0,1
+R247,replay,C3,P09_M3,3,1,1,encouragement,"Teruskan usaha gigih kamu, sedikit lagi pasti boleh kuasai!",0,0,0,0,1
+R248,replay,C1,P23_M4,4,0,3,tip,Cuba sebut suku kata dengan kuat sambil mendengar rakaman audio untuk lebih jelas.,0,0,0,0,1
+R249,replay,C4,P08_M1,1,3,4,tip,Cuba dengar bunyi warna berulang kali untuk lebih mudah ingat.,0,0,0,0,1
+R250,replay,C1,P11_M3,3,0,2,encouragement,"Teruskan usaha gigih kamu, cikgu bangga dengan kemajuan ini!",0,0,0,0,1
+R251,replay,C1,P08_M2,2,0,7,tip,Cuba dengar bunyi vokal berulang kali untuk lebih faham dan ingat.,0,0,0,0,1
+R252,replay,C2,P09_M1,1,2,6,feedback,"Bagus cuba lagi, awak sudah berusaha dengan baik!",0,0,0,0,1
+R253,replay,C1,P10_M4,4,0,3,tip,Cuba bayangkan bentuk huruf ma-mi-mu sebagai gambar objek yang menarik perhatian.,0,0,0,0,1
+R254,replay,C1,P07_M2,2,0,1,tip,Cuba sebut vokal dengan kuat sambil melihat gambar huruf untuk lebih ingat.,0,0,0,0,1
+R255,replay,C1,P17_M2,2,0,5,tip,Cuba dengar bunyi vokal berulang kali untuk lebih faham dan ingat.,0,0,0,0,1
+R256,replay,C3,P10_M1,1,3,3,encouragement,"Teruskan usaha, kamu pasti boleh melakukannya dengan lebih baik nanti.",0,0,0,0,1
+R257,replay,C4,P15_M1,1,3,4,tip,Cuba dengar bunyi warna berulang kali untuk lebih mudah ingat.,0,0,0,0,1
+R258,replay,C3,P19_M3,3,0,0,encouragement,"Teruskan usaha cemerlang ini, anda sangat bijak!",0,0,0,0,1
+R259,replay,C1,P10_M2,2,0,4,tip,Cuba lihat gambar sambil sebut huruf dengan kuat untuk lebih faham.,0,0,0,0,1
+R260,replay,C2,P08_M1,1,3,4,feedback,"Bagus, kamu sudah mencuba dengan sangat baik hari ini!",0,0,0,0,1
+R261,replay,C3,P22_M3,3,0,2,feedback,"Hebat, anda berjaya mengenal pasti suku kata dengan tepat!",0,0,0,0,1
+R262,replay,C1,P24_M2,2,0,1,feedback,Hebat! Kamu berjaya menyelesaikan misi vokal dengan sangat baik.,0,0,0,0,1
+R263,replay,C3,P08_M2,2,0,7,feedback,"Tahniah, kamu berjaya mengenal pasti bunyi vokal dengan baik!",0,0,0,0,1
+R264,replay,C1,P17_M2,2,0,5,feedback,Hebat! Kamu berjaya selesaikan misi vokal dengan baik.,0,0,0,0,1
+R265,replay,C1,P27_M1,1,1,1,tip,Cuba dengarkan sebutan warna berulang kali untuk lebih mudah mengingatinya.,0,0,0,0,1
+R266,replay,C1,P28_M4,4,0,1,feedback,Hebat! Kamu berjaya membaca suku kata dengan sangat baik.,1,0,0,0,0
+R267,replay,C1,P15_M4,4,0,2,tip,Cuba baca suku kata dengan kuat untuk membantu ingatan kamu.,0,0,0,0,1
+R268,replay,C1,P28_M4,4,0,1,encouragement,"Teruskan usaha gigih ini, kamu semakin mahir setiap hari!",0,0,0,0,1
+R269,replay,C1,P23_M1,1,5,7,feedback,"Bagus, awak sudah cuba yang terbaik hari ini!",0,0,0,0,1
+R270,replay,C4,P02_M1,1,1,5,encouragement,"Jangan putus asa, kita cuba lagi perlahan-lahan ya.",0,0,0,0,1
+R271,replay,C1,P17_M4,4,0,1,encouragement,"Teruskan usaha gigih kamu, kamu semakin bijak setiap hari.",0,0,0,0,1
+R272,replay,C1,P27_M2,2,0,1,tip,Cuba dengar rakaman suara ini berulang kali untuk lebih faham.,0,0,0,0,1
+R273,replay,C1,P22_M4,4,0,2,feedback,Hebat! Kamu berjaya menyebut suku kata ma-mi-mu dengan baik.,1,0,0,0,0
+R274,replay,C1,P16_M4,4,1,2,encouragement,"Teruskan usaha, kamu semakin mahir membaca suku kata ini.",1,0,0,0,0
+R275,replay,C3,P18_M3,3,1,2,feedback,"Bagus, anda berjaya mengenal pasti suku kata dengan baik!",0,0,0,0,1
+R276,replay,C3,P15_M4,4,0,2,encouragement,"Teruskan usaha gigih kamu, sedikit lagi pasti akan lebih mahir.",0,0,0,0,1
+R277,replay,C3,P18_M1,1,8,8,tip,Cuba perhatikan gambar warna dengan lebih teliti sebelum membuat pilihan ya.,0,0,0,0,1
+R278,replay,C3,P28_M4,4,0,1,encouragement,"Teruskan usaha yang cemerlang ini, kamu memang bijak!",0,0,0,0,1
+R279,replay,C1,P13_M1,1,5,5,feedback,"Bagus, kamu sudah cuba yang terbaik hari ini!",0,0,0,0,1
+R280,replay,C1,P02_M4,4,2,3,tip,Cuba lukis bentuk huruf di udara sambil sebut bunyinya dengan kuat.,0,0,0,0,1
+R281,replay,C3,P01_M2,2,1,0,tip,Cuba sebut bunyi huruf itu perlahan-lahan sambil melihat bentuk huruf tersebut.,0,0,0,0,1
+R282,replay,C3,P22_M1,1,2,2,encouragement,"Teruskan usaha, kamu semakin mahir memadankan warna setiap hari.",0,0,0,0,1
+R283,replay,C3,P10_M3,3,0,1,tip,Cuba perhatikan warna dan bentuk huruf pada kad untuk lebih mudah ingat.,0,0,0,0,1
+R284,replay,C1,P20_M3,3,0,1,feedback,Hebat! Kamu berjaya menyebut ba-bi-bu dengan sangat baik.,1,0,0,0,0
+R285,replay,C3,P14_M2,2,0,2,encouragement,"Teruskan usaha gigih anda, anda semakin mahir setiap hari.",0,0,0,0,1
+R286,replay,C1,P07_M1,1,2,2,tip,Cuba sebut nama warna dengan kuat sambil melihat kad gambar berwarna.,0,0,0,0,1
+R287,replay,C1,P13_M1,1,5,5,encouragement,"Jangan putus asa, kita cuba lagi perlahan-lahan ya.",0,0,0,0,1
+R288,replay,C3,P23_M4,4,0,3,feedback,"Hebat, anda berjaya menyusun semua huruf dengan betul!",0,0,0,0,1
+R289,replay,C2,P13_M1,1,5,5,feedback,"Bagus, kamu sudah mencuba dengan sangat baik hari ini!",0,0,0,0,1
+R290,replay,C1,P05_M1,1,0,2,encouragement,"Teruskan usaha gigih anda, anda semakin bijak setiap hari.",0,0,0,0,1
+R291,replay,C4,P21_M1,1,4,4,tip,Cuba lihat gambar warna dengan lebih teliti sebelum memadankannya dengan objek.,0,0,0,0,1
+R292,replay,C2,P11_M1,1,2,5,tip,Cuba sebut warna dengan kuat sambil melihat gambar untuk lebih ingat.,0,0,0,0,1
+R293,replay,C1,P15_M2,2,0,8,tip,Cuba sebut perkataan dengan kuat sambil melihat huruf untuk membantu ingatan anda.,0,0,0,0,1
+R294,replay,C3,P07_M2,2,0,1,tip,Cuba lihat bentuk huruf sambil mendengar bunyinya dengan teliti ya.,0,0,0,0,1
+R295,replay,C1,P01_M2,2,1,0,tip,Cuba sebut vokal dengan kuat sambil melihat gambar huruf untuk lebih ingat.,0,0,0,0,1
+R296,replay,C1,P15_M3,3,0,2,feedback,Hebat! Kamu berjaya selesaikan misi ba-bi-bu ini.,0,0,0,0,1
+R297,replay,C1,P19_M3,3,0,0,feedback,Hebat! Kamu berjaya membaca semua suku kata dengan tepat.,1,0,0,0,0
+R298,replay,C1,P23_M3,3,0,3,feedback,"Hebat, anda berjaya menyelesaikan misi ini dengan baik!",0,0,0,0,1
+R299,replay,C3,P26_M2,2,0,2,feedback,"Hebat, kamu berjaya mencari semua huruf vokal dengan baik!",0,0,0,0,1
+R300,replay,C1,P20_M3,3,0,1,encouragement,"Teruskan usaha gigih ini, kamu semakin bijak setiap hari!",0,0,0,0,1
+R301,replay,C1,P09_M2,2,0,2,tip,Gunakan kad gambar berwarna-warni untuk membantu kamu mengecam bunyi vokal dengan lebih jelas.,0,0,0,0,1
+R302,replay,C3,P01_M1,1,1,2,encouragement,"Teruskan usaha, kamu semakin mahir memadankan warna dengan objek!",0,0,0,0,1
+R303,replay,C3,P23_M3,3,0,3,feedback,"Hebat, anda berjaya mengenal pasti semua suku kata dengan baik!",0,0,0,0,1
+R304,replay,C3,P26_M3,3,0,2,tip,Cuba sebut suku kata dengan kuat sambil melihat kad gambar tersebut.,0,0,0,0,1
+R305,replay,C3,P26_M2,2,0,2,encouragement,"Teruskan usaha gigih kamu, setiap langkah membawa kemajuan yang besar.",0,0,0,0,1
+R306,replay,C1,P03_M4,4,0,1,encouragement,"Teruskan usaha gigih kamu, cikgu bangga dengan pencapaian hari ini!",0,0,0,0,1
+R307,replay,C3,P02_M3,3,1,5,tip,Cuba sentuh kad suku kata sambil sebut bunyinya dengan kuat.,0,0,0,0,1
+R308,replay,C1,P23_M2,2,0,10,tip,Cuba dengar sebutan huruf dengan teliti sambil menyebutnya semula perlahan-lahan.,0,0,0,0,1
+R309,replay,C1,P16_M1,1,1,4,tip,Cuba sentuh dan susun kad warna ini dengan tangan kamu.,0,0,0,0,1
+R310,replay,C1,P13_M4,4,0,2,encouragement,"Teruskan usaha gigih kamu, cikgu bangga dengan pencapaian ini!",0,0,0,0,1
+R311,replay,C1,P04_M4,4,0,0,encouragement,"Teruskan usaha cemerlang ini, kamu memang bijak dan sangat hebat!",0,0,0,0,1
+R312,replay,C1,P20_M4,4,0,3,tip,Cuba sebut suku kata sambil melukis bentuk huruf di udara dengan jari.,0,0,0,0,1
+R313,replay,C1,P12_M4,4,0,2,encouragement,"Teruskan usaha gigih, kamu semakin mahir membaca setiap hari!",1,0,0,0,0
+R314,replay,C1,P02_M2,2,0,11,feedback,"Hebat, anda berjaya menyelesaikan misi ini dengan baik!",0,0,0,0,1
+R315,replay,C3,P16_M3,3,0,0,encouragement,"Teruskan usaha yang cemerlang ini, anda memang bijak!",0,0,0,0,1
+R316,replay,C1,P10_M1,1,3,3,encouragement,"Jangan berputus asa, teruskan usaha dan kita cuba lagi nanti.",0,0,0,0,1
+R317,replay,C1,P20_M2,2,0,1,encouragement,"Teruskan usaha gigih ini, kamu semakin mahir setiap hari!",0,0,0,0,1
+R318,replay,C3,P08_M1,1,3,4,encouragement,"Jangan berputus asa, mari kita cuba lagi dengan lebih tenang.",0,0,0,0,1
+R319,replay,C1,P19_M2,2,0,1,tip,Cuba dengar bunyi vokal berulang kali untuk lebih faham sebutan.,0,0,0,0,1
+R320,replay,C3,P04_M1,1,0,2,encouragement,"Teruskan usaha yang cemerlang ini, kamu memang bijak!",0,0,0,0,1
+R321,replay,C3,P21_M2,2,0,4,tip,Cuba gunakan kad imbasan berwarna-warni untuk membantu kamu mengecam bentuk huruf dengan lebih jelas.,0,0,0,0,1
+R322,replay,C1,P10_M3,3,0,1,tip,"Cuba lihat gambar objek yang bermula dengan suku kata ba, bi, dan bu.",0,0,0,0,1
+R323,replay,C3,P22_M2,2,0,1,feedback,Hebat! Kamu berjaya mencari huruf vokal dengan sangat baik.,0,0,0,0,1
+R324,replay,C2,P21_M3,3,2,4,tip,Cuba lihat gambar suku kata ini dengan lebih teliti sebelum menyebutnya.,0,0,0,0,1
+R325,replay,C3,P08_M3,3,0,1,encouragement,"Teruskan usaha gigih anda, anda semakin mahir setiap hari!",0,0,0,0,1
+R326,replay,C2,P02_M3,3,1,5,feedback,"Bagus, kamu sudah cuba yang terbaik hari ini!",0,0,0,0,1
+R327,replay,C1,P11_M2,2,0,4,tip,Cuba sebut vokal dengan kuat sambil melihat gambar huruf yang berwarna-warni.,0,0,0,0,1
+R328,replay,C1,P14_M3,3,0,1,encouragement,"Teruskan usaha gigih kamu, cikgu bangga dengan pencapaian hari ini!",0,0,0,0,1
+R329,replay,C3,P17_M3,3,0,3,feedback,Hebat! Kamu berjaya mengenal pasti semua bunyi suku kata.,0,0,0,0,1
+R330,replay,C3,P11_M4,4,0,1,feedback,Hebat! Kamu berjaya menyusun huruf dengan sangat baik.,0,0,0,0,1
+R331,replay,C3,P24_M1,1,2,2,feedback,"Bagus, kamu sudah cuba memadankan warna dengan baik!",0,0,0,0,1
+R332,replay,C1,P21_M4,4,0,3,tip,Cuba lihat kad gambar berwarna untuk lebih mudah ingat bunyi suku kata.,0,0,0,0,1
+R333,replay,C1,P22_M2,2,0,1,encouragement,"Teruskan usaha gigih ini, kamu pasti boleh menjadi lebih hebat lagi!",0,0,0,0,1
+R334,replay,C1,P05_M3,3,0,0,feedback,Hebat! Kamu berjaya selesaikan misi ini dengan sempurna.,0,0,0,0,1
+R335,replay,C3,P23_M2,2,0,10,feedback,"Tahniah, awak sudah mencuba dengan sangat baik hari ini!",0,0,0,0,1
+R336,replay,C2,P09_M1,1,2,6,encouragement,"Jangan putus asa, kita cuba lagi perlahan-lahan bersama ya.",0,0,0,0,1
+R337,replay,C3,P16_M4,4,1,2,feedback,"Bagus, kamu berjaya menyusun kepingan huruf dengan baik!",0,0,0,0,1
+R338,replay,C3,P15_M4,4,0,2,tip,Cuba sebutkan bunyi suku kata itu dengan kuat semasa menyusun huruf tersebut.,0,0,0,0,1
+R339,replay,C3,P10_M3,3,0,1,feedback,Hebat! Kamu berjaya mengenal pasti suku kata dengan tepat.,0,0,0,0,1
+R340,replay,C1,P12_M1,1,1,3,tip,Cuba padankan warna dengan gambar objek sebenar untuk lebih mudah ingat.,0,0,0,0,1
+R341,replay,C1,P16_M2,2,0,2,encouragement,"Teruskan usaha gigih, kamu semakin mahir setiap hari.",0,0,0,0,1
+R342,replay,C1,P21_M1,1,4,4,encouragement,"Jangan berputus asa, kita cuba lagi perlahan-lahan bersama ya.",0,0,0,0,1
+R343,replay,C2,P15_M1,1,3,4,tip,Cuba sebut nama warna dengan kuat sambil membaca teks untuk membantu ingatan.,0,0,0,0,1
+R344,replay,C1,P28_M1,1,5,5,feedback,"Hebat, awak sudah cuba yang terbaik hari ini!",0,0,0,0,1
+R345,replay,C3,P28_M1,1,5,5,tip,Cuba sentuh objek sambil mendengar nama warna untuk lebih mudah ingat.,0,0,0,0,1
+R346,replay,C1,P15_M3,3,0,2,tip,Cuba baca suku kata dengan kuat sambil melihat bentuk hurufnya.,0,0,0,0,1
+R347,replay,C1,P19_M2,2,0,1,encouragement,"Teruskan usaha gigih ini, kamu semakin mahir setiap hari!",0,0,0,0,1
+R348,replay,C1,P15_M1,1,3,4,encouragement,"Jangan putus asa, kita cuba lagi dengan cara yang lebih seronok.",0,0,0,0,1
+R349,replay,C3,P05_M2,2,1,0,encouragement,"Teruskan usaha gigih anda, anda pasti boleh menjadi lebih hebat.",0,0,0,0,1
+R350,replay,C3,P19_M4,4,0,0,tip,Cuba dengar bunyi suku kata dengan lebih teliti untuk misi seterusnya.,0,0,0,1,0
+R351,replay,C1,P06_M4,4,0,3,encouragement,"Teruskan usaha gigih kamu, cikgu bangga dengan pencapaian ini!",0,0,0,0,1
+R352,replay,C1,P01_M4,4,0,3,encouragement,"Teruskan usaha gigih kamu, kamu semakin mahir membaca setiap hari!",1,0,0,0,0
+R353,replay,C3,P14_M1,1,6,8,feedback,Terima kasih kerana mencuba Misi Warna hari ini!,0,0,0,0,1
+R354,replay,C1,P24_M2,2,0,1,encouragement,"Teruskan usaha gigih ini, kamu semakin mahir membaca setiap hari!",1,0,0,0,0
+R355,replay,C1,P26_M1,1,2,3,tip,Cuba sebut warna dengan kuat sambil melihat gambar untuk lebih mudah ingat.,0,0,0,0,1
+R356,replay,C3,P09_M1,1,2,6,tip,Cuba lihat gambar warna dengan lebih teliti sebelum memilih jawapan.,0,0,0,0,1
+R357,replay,C3,P19_M4,4,0,0,feedback,Hebat! Anda berjaya menyusun semua huruf dengan betul.,0,0,0,0,1
+R358,replay,C3,P11_M2,2,0,4,encouragement,"Teruskan usaha gigih anda, anda pasti boleh melakukannya dengan lebih baik lagi.",0,0,0,0,1
+R359,replay,C3,P06_M2,2,1,4,tip,Cuba sebut bunyi huruf itu dengan kuat sambil menyentuh bentuk hurufnya.,0,0,0,0,1
+R360,replay,C2,P28_M1,1,5,5,encouragement,"Jangan putus asa, kita cuba lagi perlahan-lahan ya.",0,0,0,0,1
+R361,replay,C3,P14_M4,4,0,2,feedback,"Hebat, anda berjaya menyusun kepingan huruf dengan betul!",0,0,0,0,1
+R362,replay,C3,P23_M1,1,5,7,feedback,Terima kasih sudah mencuba Misi Warna hari ini.,0,0,0,0,1
+R363,replay,C2,P06_M2,2,1,4,encouragement,"Jangan berputus asa, kita akan cuba lagi dengan lebih perlahan.",0,0,0,0,1
+R364,replay,C1,P08_M2,2,0,7,feedback,"Hebat, kamu berjaya selesaikan misi ini dengan baik!",0,0,0,0,1
+R365,replay,C3,P13_M3,3,0,2,tip,Cuba sebut suku kata dengan kuat sambil melihat kad gambar tersebut.,0,0,0,0,1
+R366,replay,C1,P26_M4,4,0,2,encouragement,"Teruskan usaha gigih anda, anda semakin mahir membaca setiap hari.",1,0,0,0,0
+R367,replay,C1,P19_M4,4,0,0,feedback,Hebat! Kamu berjaya selesaikan misi ma-mi-mu dengan cemerlang.,0,0,0,0,1
+R368,replay,C3,P03_M2,2,0,2,feedback,Hebat! Kamu berjaya mencari semua huruf vokal dengan teliti.,0,0,0,0,1
+R369,replay,C1,P06_M4,4,0,3,feedback,Hebat! Kamu berjaya selesaikan misi ma-mi-mu dengan baik.,0,0,0,0,1
+R370,replay,C1,P19_M3,3,0,0,encouragement,"Teruskan usaha cemerlang ini, kamu memang bijak membaca!",1,0,0,0,0
+R371,replay,C3,P16_M2,2,0,2,tip,Cuba gunakan jari untuk melukis bentuk huruf di atas pasir atau doh.,0,0,0,0,1
+R372,replay,C1,P26_M4,4,0,2,tip,Cuba sebut suku kata dengan kuat sambil melihat gambar untuk lebih ingat.,0,0,0,0,1
+R373,replay,C3,P22_M3,3,0,2,tip,Cuba sebut suku kata dengan kuat sambil menyentuh kad untuk ingatan lebih kuat.,0,0,0,0,1
+R374,replay,C4,P21_M1,1,4,4,feedback,"Bagus sekali, kamu sudah mencuba dengan sangat baik hari ini!",0,0,0,0,1
+R375,replay,C1,P07_M3,3,0,0,tip,Cuba lihat gambar objek sambil sebut suku kata dengan kuat.,0,0,0,0,1
+R376,replay,C3,P18_M4,4,0,2,encouragement,"Teruskan usaha gigih kamu, kamu pasti boleh jadi lebih mahir!",0,0,0,0,1
+R377,replay,C3,P15_M3,3,0,2,feedback,Hebat! Kamu berjaya mengenal pasti suku kata dengan baik.,0,0,0,0,1
+R378,replay,C3,P13_M1,1,5,5,feedback,"Kamu sudah cuba yang terbaik, jom cuba lagi!",0,0,0,0,1
+R379,replay,C3,P17_M1,1,2,5,tip,Cuba dengar bunyi warna sambil menutup mata untuk lebih fokus.,0,0,0,0,1
+R380,replay,C4,P02_M1,1,1,5,tip,Gunakan objek berwarna di sekeliling untuk membantu kamu memadankan warna dengan lebih mudah.,0,0,0,0,1
+R381,replay,C1,P12_M4,4,0,2,tip,"Cuba lihat gambar objek yang bermula dengan suku kata ma, mi, dan mu.",0,0,0,0,1
+R382,replay,C3,P23_M4,4,0,3,tip,Cuba sebutkan bunyi suku kata tersebut dengan kuat sambil mendengar untuk lebih jelas.,0,0,0,0,1
+R383,replay,C3,P02_M3,3,1,5,encouragement,"Jangan putus asa, kita cuba lagi perlahan-lahan ya.",0,0,0,0,1
+R384,replay,C3,P18_M2,2,0,3,encouragement,"Teruskan usaha gigih kamu, setiap langkah membawa kamu lebih dekat kepada kejayaan.",0,0,0,0,1
+R385,replay,C4,P13_M1,1,5,5,encouragement,"Jangan putus asa, kita cuba lagi dengan lebih perlahan nanti.",0,0,0,0,1
+R386,replay,C3,P22_M4,4,0,2,tip,Gunakan jari untuk menyentuh huruf sambil mendengar bunyi suku kata tersebut.,0,0,0,0,1
+R387,replay,C3,P03_M4,4,0,1,tip,Cuba sebutkan bunyi suku kata itu dengan kuat semasa menyusun kepingan huruf.,0,0,0,0,1
+R388,replay,C4,P02_M3,3,1,5,tip,Cuba sentuh kad suku kata sambil sebut bunyinya dengan kuat.,0,0,0,0,1
+R389,replay,C3,P13_M2,2,0,1,encouragement,"Teruskan usaha yang cemerlang ini, kamu pasti boleh jadi lebih hebat!",0,0,0,0,1
+R390,replay,C3,P23_M2,2,0,10,encouragement,"Jangan berputus asa, mari kita cuba lagi dengan lebih tenang.",0,0,0,0,1
+R391,replay,C3,P21_M4,4,0,3,feedback,Hebat! Kamu berjaya menyusun huruf dengan sangat baik.,0,0,0,0,1
+R392,replay,C1,P21_M2,2,0,4,feedback,"Tahniah, awak sudah berjaya selesaikan misi ini!",0,0,0,0,1
+R393,replay,C3,P16_M3,3,0,0,tip,Cuba sentuh kad suku kata sambil menyebut bunyinya dengan kuat.,0,0,0,0,1
+R394,replay,C1,P05_M2,2,1,0,encouragement,"Teruskan usaha, anda semakin mahir menyebut vokal dengan betul.",1,0,0,0,0
+R395,replay,C3,P13_M4,4,0,2,feedback,"Hebat, kamu berjaya menyusun semua huruf dengan betul!",0,0,0,0,1
+R396,replay,C3,P27_M4,4,1,0,tip,Cuba sebutkan bunyi suku kata itu perlahan-lahan sambil mendengar untuk lebih faham.,0,0,0,0,1
+R397,replay,C2,P11_M1,1,2,5,encouragement,"Jangan putus asa, kita cuba lagi perlahan-lahan ya.",0,0,0,0,1
+R398,replay,C3,P12_M4,4,0,2,feedback,"Hebat, kamu berjaya menyusun semua huruf dengan betul!",0,0,0,0,1
+R399,replay,C1,P21_M2,2,0,4,tip,Cuba gunakan kad gambar berwarna untuk membantu awak mengenal pasti vokal dengan lebih mudah.,0,0,0,0,1
+R400,replay,C3,P25_M3,3,0,1,feedback,Hebat! Anda berjaya mengenal pasti suku kata dengan tepat.,0,0,0,0,1
+R401,replay,C4,P28_M1,1,5,5,encouragement,"Jangan berputus asa, kita cuba lagi perlahan-lahan bersama-sama ya.",0,0,0,0,1
+R402,replay,C1,P28_M1,1,5,5,encouragement,"Jangan putus asa, kita cuba lagi dengan lebih tenang ya.",0,0,0,0,1
+R403,replay,C4,P17_M1,1,2,5,encouragement,"Jangan putus asa, kita cuba lagi perlahan-lahan ya.",0,0,0,0,1
+R404,replay,C1,P23_M1,1,5,7,encouragement,"Jangan putus asa, kita cuba lagi perlahan-lahan ya.",0,0,0,0,1
+R405,replay,C1,P03_M2,2,0,2,feedback,Hebat! Kamu berjaya menyebut vokal dengan sangat baik.,1,0,0,0,0
+R406,replay,C3,P04_M4,4,0,0,encouragement,"Teruskan usaha cemerlang ini, anda memang bijak!",0,0,0,0,1
+R407,replay,C2,P15_M1,1,3,4,encouragement,"Jangan putus asa, kita cuba lagi perlahan-lahan bersama ya.",0,0,0,0,1
+R408,replay,C4,P15_M1,1,3,4,feedback,Tahniah kerana sudah mencuba misi warna hari ini!,0,0,0,0,1
+R409,replay,C1,P17_M2,2,0,5,encouragement,"Jangan putus asa, kita cuba lagi dengan lebih tenang nanti.",0,0,0,0,1
+R410,replay,C1,P06_M1,1,0,2,encouragement,"Teruskan usaha gigih kamu, kamu semakin bijak setiap hari!",0,0,0,0,1
+R411,replay,C1,P27_M2,2,0,1,feedback,"Hebat, kamu berjaya selesaikan misi vokal dengan sangat baik!",0,0,0,0,1
+R412,replay,C1,P16_M3,3,0,0,feedback,Hebat! Kamu berjaya membaca semua suku kata dengan betul.,1,0,0,0,0
+R413,replay,C3,P27_M4,4,1,0,encouragement,"Teruskan usaha yang hebat ini, kamu semakin mahir setiap hari.",0,0,0,0,1
+R414,replay,C3,P13_M1,1,5,5,tip,Cuba sentuh objek sambil mendengar nama warna untuk lebih faham.,0,0,0,0,1
+R415,replay,C1,P22_M4,4,0,2,tip,Cuba lukis bentuk huruf di udara sambil menyebut bunyinya dengan kuat.,0,0,0,0,1
+R416,replay,C3,P23_M1,1,5,7,encouragement,"Jangan putus asa, kita cuba lagi dengan lebih tenang nanti.",0,0,0,0,1
+R417,replay,C3,P26_M3,3,0,2,encouragement,"Teruskan usaha gigih anda, anda semakin mahir setiap hari.",0,0,0,0,1
+R418,replay,C3,P25_M2,2,0,2,encouragement,"Teruskan usaha yang cemerlang ini, kamu semakin mahir setiap hari!",0,0,0,0,1
+R419,replay,C1,P05_M2,2,1,0,tip,Cuba lihat gambar huruf sambil mendengar bunyi vokal dengan teliti.,0,0,0,0,1
+R420,replay,C1,P02_M4,4,2,3,encouragement,"Teruskan usaha, kamu semakin mahir mengenal suku kata ini.",0,0,0,0,1
+R421,replay,C1,P15_M4,4,0,2,encouragement,"Teruskan usaha gigih kamu, sedikit lagi pasti kamu lebih lancar.",0,0,0,0,1
+R422,replay,C3,P15_M2,2,0,8,tip,Cuba sebut bunyi huruf itu dengan kuat sambil melihat bentuk hurufnya.,0,0,0,0,1
+R423,replay,C3,P12_M4,4,0,2,encouragement,"Teruskan usaha yang cemerlang ini, kamu memang bijak!",0,0,0,0,1
+R424,replay,C1,P18_M1,1,8,8,tip,Cuba padankan warna dengan gambar objek sebenar untuk lebih jelas.,0,0,0,0,1
+R425,replay,C1,P14_M4,4,0,2,tip,Cuba gerakkan tangan di udara sambil menyebut bunyi suku kata tersebut.,0,0,0,0,1
+R426,replay,C1,P02_M2,2,0,11,encouragement,"Jangan risau, kita akan cuba lagi dengan cara yang lebih mudah.",0,0,0,0,1
+R427,replay,C1,P13_M2,2,0,1,tip,Cuba sebut vokal sambil melukis bentuk huruf di udara dengan jari.,0,0,0,0,1
+R428,replay,C3,P13_M2,2,0,1,tip,Cuba sebut bunyi huruf itu dengan kuat sambil menyentuh bentuk huruf tersebut.,0,0,0,0,1
+R429,replay,C1,P09_M2,2,0,2,encouragement,"Teruskan usaha gigih kamu, cikgu bangga dengan kemajuan kamu hari ini.",0,0,0,0,1
+R430,replay,C3,P09_M2,2,0,2,encouragement,"Teruskan usaha yang hebat ini, anda semakin mahir setiap hari.",0,0,0,0,1
+R431,replay,C1,P18_M4,4,0,2,feedback,Hebat! Kamu berjaya selesaikan misi ma-mi-mu dengan baik.,0,0,0,0,1
+R432,replay,C3,P26_M4,4,0,2,feedback,Hebat! Anda berjaya menyusun huruf dengan sangat baik.,0,0,0,0,1
+R433,replay,C4,P21_M3,3,2,4,feedback,"Bagus, kamu sudah cuba yang terbaik hari ini!",0,0,0,0,1
+R434,replay,C1,P12_M2,2,0,1,feedback,Hebat! Kamu berjaya menyelesaikan misi vokal dengan sangat baik.,0,0,0,0,1
+R435,replay,C2,P17_M1,1,2,5,tip,Cuba dengar bunyi warna berulang kali untuk lebih mudah ingat.,0,0,0,0,1
+R436,replay,C3,P04_M2,2,0,1,feedback,Hebat! Kamu berjaya mengenal pasti bunyi vokal dengan tepat.,0,0,0,0,1
+R437,replay,C4,P02_M3,3,1,5,feedback,"Bagus, kamu sudah cuba yang terbaik hari ini!",0,0,0,0,1
+R438,replay,C1,P10_M1,1,3,3,tip,Cuba gunakan kad warna yang terang untuk membantu kamu mengenal pasti warna dengan lebih jelas.,0,0,0,0,1
+R439,replay,C1,P08_M2,2,0,7,encouragement,"Jangan risau, kita akan cuba lagi dengan cara yang lebih mudah.",0,0,0,0,1
+R440,replay,C3,P17_M1,1,2,5,feedback,"Bagus, kamu sudah cuba yang terbaik hari ini!",0,0,0,0,1
+R441,replay,C1,P27_M4,4,1,0,tip,Cuba sebut suku kata dengan kuat sambil mendengar rakaman audio berulang kali.,0,0,0,0,1
+R442,replay,C1,P20_M3,3,0,1,tip,Cuba sebut suku kata dengan kuat sambil melukis bentuk huruf di udara.,0,0,0,0,1
+R443,replay,C1,P01_M3,3,0,1,feedback,Hebat! Kamu berjaya membaca suku kata dengan sangat baik.,1,0,0,0,0
+R444,replay,C1,P13_M3,3,0,2,encouragement,"Teruskan usaha, kamu semakin mahir membaca setiap hari!",1,0,0,0,0
+R445,replay,C3,P06_M1,1,0,2,tip,Cuba sebut nama warna dengan kuat sambil menyentuh objek tersebut.,0,0,0,0,1
+R446,replay,C1,P02_M3,3,1,5,encouragement,"Jangan putus asa, kita cuba lagi perlahan-lahan ya.",0,0,0,0,1
+R447,replay,C1,P06_M3,3,0,4,encouragement,"Jangan risau, kita cuba lagi perlahan-lahan supaya lebih mahir.",0,0,0,0,1
+R448,replay,C1,P05_M2,2,1,0,feedback,"Bagus, anda hampir berjaya melakukannya dengan baik!",0,0,0,0,1
+R449,replay,C3,P14_M1,1,6,8,encouragement,"Jangan berputus asa, kita cuba lagi dengan lebih tenang nanti.",0,0,0,0,1
+R450,replay,C3,P24_M3,3,1,1,tip,Cuba perhatikan warna pada kad suku kata untuk membantu kamu mengenalinya.,0,0,0,0,1
+R451,replay,C1,P20_M1,1,0,2,encouragement,"Teruskan usaha gigih anda, anda semakin mahir setiap hari!",0,0,0,0,1
+R452,replay,C3,P03_M4,4,0,1,encouragement,"Teruskan usaha yang cemerlang ini, anda semakin mahir setiap hari.",0,0,0,0,1
+R453,replay,C3,P12_M3,3,1,1,tip,Cuba perhatikan warna atau bentuk kad suku kata untuk lebih mudah ingat.,0,0,0,0,1
+R454,replay,C3,P02_M4,4,2,3,feedback,"Bagus, kamu sudah berjaya menyusun kepingan huruf dengan baik!",0,0,0,0,1
+R455,replay,C1,P13_M4,4,0,2,tip,Cuba sebut suku kata dengan kuat sambil melukis bentuk huruf di udara.,0,0,0,0,1
+R456,replay,C2,P16_M1,1,1,4,encouragement,"Jangan berputus asa, kita cuba lagi perlahan-lahan ya.",0,0,0,0,1
+R457,replay,C3,P14_M3,3,0,1,encouragement,"Teruskan usaha gigih anda, anda semakin mahir setiap hari!",0,0,0,0,1
+R458,replay,C3,P05_M4,4,0,0,feedback,Hebat! Anda berjaya menyusun semua huruf dengan betul.,0,0,0,0,1
+R459,replay,C3,P14_M2,2,0,2,tip,Cuba sentuh huruf timbul atau gunakan plastisin untuk membentuk huruf vokal tersebut.,0,0,0,0,1
+R460,replay,C1,P05_M4,4,0,0,tip,Cuba lihat gambar sambil sebut bunyi suku kata dengan kuat.,0,0,0,0,1
+R461,replay,C1,P02_M4,4,2,3,feedback,"Bagus, kamu sudah cuba yang terbaik hari ini!",0,0,0,0,1
+R462,replay,C1,P21_M3,3,2,4,encouragement,"Jangan putus asa, kita cuba lagi perlahan-lahan ya sayang.",0,0,0,0,1
+R463,replay,C3,P13_M3,3,0,2,encouragement,"Teruskan usaha gigih anda, anda semakin bijak setiap hari!",0,0,0,0,1
+R464,replay,C3,P01_M3,3,0,1,tip,Cuba sebut suku kata dengan kuat sambil melihat kad gambar tersebut.,0,0,0,0,1
+R465,replay,C1,P27_M2,2,0,1,encouragement,"Teruskan usaha gigih anda, anda semakin mahir setiap hari.",0,0,0,0,1
+R466,replay,C3,P04_M3,3,0,0,encouragement,"Teruskan usaha cemerlang ini, anda memang sangat bijak!",0,0,0,0,1
+R467,replay,C3,P03_M2,2,0,2,tip,Cuba sebut bunyi huruf itu kuat-kuat sambil melihat bentuknya.,0,0,0,0,1
+R468,replay,C1,P19_M3,3,0,0,tip,Cuba sebut suku kata dengan kuat sambil mendengar rakaman suara sendiri.,0,0,0,0,1
+R469,replay,C1,P18_M2,2,0,3,encouragement,"Teruskan usaha gigih anda, anda semakin bijak setiap hari!",0,0,0,0,1
+R470,replay,C2,P02_M3,3,1,5,tip,Gunakan kad huruf berwarna dan gerakkan jari mengikut bentuk huruf tersebut.,0,0,0,0,1
+R471,replay,C3,P01_M3,3,0,1,encouragement,"Teruskan usaha gigih kamu, kamu semakin mahir setiap hari!",0,0,0,0,1
+R472,replay,C1,P25_M2,2,0,2,feedback,"Hebat, kamu berjaya selesaikan misi ini dengan baik!",0,0,0,0,1
+R473,replay,C1,P20_M4,4,0,3,feedback,Hebat! Kamu berjaya menyebut ma-mi-mu dengan sangat baik.,1,0,0,0,0
+R474,replay,C3,P05_M2,2,1,0,feedback,"Bagus, anda berjaya mengenal pasti hampir semua huruf vokal!",0,0,0,0,1
+R475,replay,C1,P17_M4,4,0,1,feedback,"Hebat, kamu berjaya sebut ma-mi-mu dengan baik!",1,0,0,0,0
+R476,replay,C3,P18_M1,1,8,8,feedback,Terima kasih kerana berusaha bersungguh-sungguh dalam misi ini.,0,0,0,0,1
+R477,replay,C3,P07_M3,3,0,0,tip,Cuba sebut suku kata tersebut dengan kuat sambil melihat kad gambarnya.,0,0,0,0,1
+R478,replay,C3,P21_M2,2,0,4,encouragement,"Teruskan usaha gigih kamu, cikgu bangga dengan pencapaian kamu hari ini.",0,0,0,0,1
+R479,replay,C3,P18_M4,4,0,2,feedback,Hebat! Kamu berjaya menyusun huruf dengan sangat baik.,0,0,0,0,1
+R480,replay,C3,P05_M2,2,1,0,tip,Cuba sebut huruf vokal dengan kuat semasa melihat bentuk huruf tersebut.,0,0,0,0,1
+R481,replay,C3,P13_M4,4,0,2,encouragement,"Teruskan usaha gigih anda, anda semakin mahir setiap hari.",0,0,0,0,1
+R482,replay,C3,P19_M3,3,0,0,feedback,Hebat! Anda berjaya menjawab semua dengan tepat.,0,0,0,0,1
+R483,replay,C3,P19_M3,3,0,0,tip,Cuba dengar bunyi suku kata dengan lebih teliti untuk cabaran seterusnya.,0,0,0,1,0
+R484,replay,C3,P01_M1,1,1,2,feedback,"Bagus, kamu sudah cuba yang terbaik hari ini!",0,0,0,0,1
+R485,replay,C1,P24_M1,1,2,2,feedback,"Bagus, anda sudah mencuba dengan baik hari ini!",0,0,0,0,1
+R486,replay,C3,P10_M4,4,0,3,feedback,Hebat! Kamu berjaya menyusun semua huruf dengan betul.,0,0,0,0,1
+R487,replay,C4,P21_M3,3,2,4,tip,Cuba lihat gambar suku kata dengan lebih teliti sebelum memilih kad.,0,0,0,0,1
+R488,replay,C3,P28_M2,2,0,1,feedback,Hebat! Kamu berjaya mencari huruf vokal dengan sangat baik.,0,0,0,0,1
+R489,replay,C3,P28_M4,4,0,1,feedback,Hebat! Kamu berjaya menyusun semua kepingan dengan betul.,0,0,0,0,1
+R490,replay,C3,P24_M3,3,1,1,feedback,"Bagus, kamu sudah cuba dengan sangat baik!",0,0,0,0,1
+R491,replay,C3,P04_M3,3,0,0,feedback,Hebat! Anda berjaya menjawab semua dengan tepat.,0,0,0,0,1
+R492,replay,C3,P03_M4,4,0,1,feedback,"Hebat, anda berjaya menyusun huruf dengan sangat tepat!",0,0,0,0,1
+R493,replay,C3,P17_M4,4,0,1,feedback,Hebat! Kamu berjaya menyusun huruf dengan sangat baik.,0,0,0,0,1
+R494,replay,C1,P25_M3,3,0,1,encouragement,"Teruskan usaha gigih ini, kamu semakin bijak setiap hari!",0,0,0,0,1
+R495,replay,C3,P06_M2,2,1,4,encouragement,"Jangan putus asa, kita cuba lagi perlahan-lahan ya.",0,0,0,0,1
+R496,replay,C3,P15_M2,2,0,8,encouragement,"Jangan berputus asa, kita cuba lagi dengan lebih perlahan ya.",0,0,0,0,1
+R497,replay,C3,P09_M4,4,1,2,encouragement,"Teruskan usaha gigih, kamu semakin mahir mengenal bunyi suku kata.",0,0,0,0,1
+R498,replay,C3,P27_M3,3,0,0,encouragement,"Teruskan usaha cemerlang ini, anda memang bijak!",0,0,0,0,1
+R499,replay,C1,P01_M2,2,1,0,encouragement,"Teruskan usaha gigih anda, anda pasti boleh melakukannya dengan lebih baik.",0,0,0,0,1
+R500,replay,C1,P09_M1,1,2,6,feedback,"Bagus, kamu sudah mencuba dengan sangat baik hari ini!",0,0,0,0,1
+R501,replay,C3,P04_M1,1,0,2,feedback,"Hebat, kamu berjaya memadankan semua warna dengan betul!",0,0,0,0,1
+R502,replay,C3,P07_M3,3,0,0,feedback,Hebat! Anda berjaya mengenal pasti semua suku kata dengan tepat.,0,0,0,0,1
+R503,replay,C3,P02_M1,1,1,5,feedback,"Bagus, kamu sudah cuba yang terbaik hari ini!",0,0,0,0,1
+R504,replay,C1,P20_M2,2,0,1,tip,Cuba sebut vokal sambil melukis bentuk huruf di udara untuk lebih ingat.,0,0,0,0,1
+R505,replay,C1,P24_M3,3,1,1,encouragement,"Teruskan usaha gigih, kamu semakin mahir setiap hari!",0,0,0,0,1
+R506,replay,C3,P02_M2,2,0,11,feedback,"Tahniah, anda berjaya mencari semua huruf vokal dengan baik!",0,0,0,0,1
+R507,replay,C1,P07_M3,3,0,0,feedback,Hebat! Kamu berjaya membaca semua suku kata dengan tepat.,1,0,0,0,0
+R508,replay,C3,P27_M2,2,0,1,encouragement,"Teruskan usaha gigih anda, anda semakin mahir setiap hari.",0,0,0,0,1
+R509,replay,C3,P25_M2,2,0,2,feedback,Hebat! Kamu berjaya mencari semua huruf vokal dengan teliti.,0,0,0,0,1
+R510,replay,C1,P04_M3,3,0,0,tip,Sebutkan suku kata dengan kuat sambil melompat untuk lebih seronok.,0,0,0,0,1
+R511,replay,C3,P09_M2,2,0,2,feedback,"Tahniah, anda berjaya mencari semua huruf vokal dengan tepat!",0,0,0,0,1
+R512,replay,C1,P11_M2,2,0,4,encouragement,"Jangan risau, kita akan cuba lagi dengan cara yang lebih mudah.",0,0,0,0,1
+R513,replay,C2,P28_M1,1,5,5,feedback,"Hebat, kamu sudah mencuba Misi Warna dengan baik!",0,0,0,0,1
+R514,replay,C3,P28_M4,4,0,1,tip,Cuba sebut bunyi suku kata dengan kuat sambil menyentuh kepingan huruf tersebut.,0,0,0,0,1
+R515,replay,C3,P10_M1,1,3,3,tip,Cuba perhatikan bentuk objek dengan teliti untuk membantu membezakan warna dengan lebih jelas.,0,0,0,0,1
+R516,replay,C3,P08_M4,4,0,3,tip,Cuba sebut bunyi suku kata itu dengan kuat semasa mendengar.,0,0,0,0,1
+R517,replay,C3,P12_M2,2,0,1,tip,Cuba perhatikan bentuk huruf dengan teliti menggunakan warna yang berbeza untuk membantu ingatan.,0,0,0,0,1
+R518,replay,C1,P26_M2,2,0,2,encouragement,"Teruskan usaha gigih anda, anda semakin bijak setiap hari!",0,0,0,0,1
+R519,replay,C1,P06_M2,2,1,4,tip,Cuba sebut bunyi vokal sambil melukis bentuk huruf di udara.,0,0,0,0,1
+R520,replay,C3,P20_M3,3,0,1,encouragement,"Teruskan usaha gigih anda, anda semakin mahir setiap hari.",0,0,0,0,1
+R521,replay,C2,P02_M1,1,1,5,tip,Cuba sentuh dan susun kad warna ini untuk lebih faham.,0,0,0,0,1
+R522,replay,C1,P15_M3,3,0,2,encouragement,"Teruskan usaha gigih, kamu semakin mahir membaca setiap hari.",1,0,0,0,0
+R523,replay,C3,P13_M4,4,0,2,tip,Cuba sebutkan bunyi suku kata itu dengan kuat sambil menyentuh hurufnya.,0,0,0,0,1
+R524,replay,C1,P01_M1,1,1,2,encouragement,"Teruskan usaha, kamu semakin mahir mengenal warna setiap hari.",0,0,0,0,1
+R525,replay,C3,P25_M4,4,0,2,feedback,Hebat! Kamu berjaya menyusun huruf dengan sangat baik.,0,0,0,0,1
+R526,replay,C2,P15_M1,1,3,4,feedback,Terima kasih kerana mencuba Misi Warna hari ini!,0,0,0,0,1
+R527,replay,C1,P07_M4,4,0,0,tip,Cuba sebut suku kata dengan kuat sambil melihat gambar untuk lebih ingat.,0,0,0,0,1
+R528,replay,C1,P05_M3,3,0,0,encouragement,"Teruskan usaha cemerlang ini, kamu sangat bijak dan hebat!",0,0,0,0,1
+R529,replay,C1,P14_M3,3,0,1,tip,Gunakan jari untuk melukis bentuk huruf di udara sambil menyebut bunyinya.,0,0,0,0,1
+R530,replay,C3,P26_M1,1,2,3,feedback,"Bagus, kamu telah mencuba dengan baik hari ini!",0,0,0,0,1
+R531,replay,C1,P15_M2,2,0,8,feedback,"Hebat, kamu berjaya selesaikan misi ini dengan baik!",0,0,0,0,1
+R532,replay,C3,P17_M2,2,0,5,tip,Cuba dengar bunyi vokal berulang kali sambil menutup mata untuk lebih fokus.,0,0,0,0,1
+R533,replay,C4,P16_M1,1,1,4,feedback,"Bagus, kamu sudah cuba yang terbaik hari ini!",0,0,0,0,1
+R534,replay,C3,P01_M2,2,1,0,feedback,"Bagus, kamu berjaya mencari hampir semua huruf vokal!",0,0,0,0,1
+R535,replay,C3,P01_M4,4,0,3,feedback,"Hebat, kamu berjaya menyusun semua huruf dengan tepat!",0,0,0,0,1
+R536,replay,C1,P04_M3,3,0,0,encouragement,"Teruskan usaha cemerlang ini, anda memang bijak dan sangat hebat!",0,0,0,0,1
+R537,replay,C3,P25_M1,1,2,2,tip,Cuba sebutkan warna dengan kuat sambil melihat gambar untuk membantu ingatan kamu.,0,0,0,0,1
+R538,replay,C1,P22_M1,1,2,2,tip,Cuba sentuh kad warna sambil sebut namanya dengan kuat.,0,0,0,0,1
+R539,replay,C3,P08_M1,1,3,4,feedback,Terima kasih sudah mencuba Misi Warna dengan baik.,0,0,0,0,1
+R540,replay,C1,P21_M2,2,0,4,encouragement,"Jangan risau, kita cuba lagi perlahan-lahan supaya lebih mahir.",0,0,0,0,1
+R541,replay,C1,P27_M4,4,1,0,encouragement,"Teruskan usaha gigih, kamu semakin mahir membaca dengan baik.",1,0,0,0,0
+R542,replay,C1,P14_M1,1,6,8,encouragement,"Jangan putus asa, kita akan cuba lagi dengan lebih santai.",0,0,0,0,1
+R543,replay,C3,P09_M2,2,0,2,tip,Cuba bayangkan bentuk huruf vokal tersebut dengan warna terang untuk lebih mudah ingat.,0,0,0,0,1
+R544,replay,C3,P10_M2,2,0,4,tip,Cuba perhatikan bentuk huruf dengan lebih teliti menggunakan warna yang terang.,0,0,0,0,1
+R545,replay,C1,P25_M1,1,2,2,encouragement,"Teruskan usaha, anda semakin bijak mengenal warna setiap hari.",0,0,0,0,1
+R546,replay,C3,P17_M3,3,0,3,tip,Cuba sebut bunyi suku kata tersebut dengan kuat sambil mendengar rakaman audio.,0,0,0,0,1
+R547,replay,C3,P27_M1,1,1,1,tip,Cuba dengar bunyi warna tersebut berulang kali untuk lebih ingat.,0,0,0,0,1
+R548,replay,C3,P20_M3,3,0,1,feedback,"Hebat, kamu berjaya mengenal pasti suku kata dengan tepat!",0,0,0,0,1
+R549,replay,C3,P27_M1,1,1,1,feedback,"Bagus, kamu berjaya memadankan warna dengan baik!",0,0,0,0,1
+R550,replay,C1,P26_M4,4,0,2,feedback,Hebat! Kamu berjaya menyelesaikan misi ma-mi-mu dengan baik.,0,0,0,0,1
+R551,replay,C1,P21_M3,3,2,4,tip,Cuba lihat gambar suku kata ini dengan lebih teliti sebelum menyebutnya.,0,0,0,0,1
+R552,replay,C1,P15_M1,1,3,4,feedback,Terima kasih kerana mencuba misi warna hari ini.,0,0,0,0,1
+R553,replay,C3,P02_M3,3,1,5,feedback,"Bagus, kamu sudah berusaha dengan baik hari ini!",0,0,0,0,1
+R554,replay,C3,P19_M1,1,1,3,encouragement,"Teruskan usaha gigih anda, anda pasti boleh melakukannya dengan lebih baik lagi.",0,0,0,0,1
+R555,replay,C1,P17_M3,3,0,3,feedback,Hebat! Kamu berjaya selesaikan misi ba-bi-bu dengan baik.,0,0,0,0,1
+R556,replay,C1,P24_M4,4,0,1,tip,Cuba bayangkan bentuk huruf ma-mi-mu dengan warna terang untuk lebih ingat.,0,0,0,0,1
+R557,replay,C2,P21_M1,1,4,4,feedback,"Bagus cuba lagi, awak sudah berusaha dengan baik!",0,0,0,0,1
+R558,replay,C3,P27_M1,1,1,1,encouragement,"Teruskan usaha gigih kamu, kamu pasti boleh menjadi lebih hebat.",0,0,0,0,1
+R559,replay,C3,P20_M4,4,0,3,encouragement,"Teruskan usaha gigih kamu, kamu semakin mahir setiap hari!",0,0,0,0,1
+R560,replay,C1,P11_M4,4,0,1,encouragement,"Teruskan usaha gigih kamu, cikgu bangga dengan pencapaian hari ini!",0,0,0,0,1
+R561,replay,C1,P21_M4,4,0,3,encouragement,"Teruskan usaha gigih kamu, cikgu bangga dengan pencapaian ini!",0,0,0,0,1
+R562,replay,C1,P26_M3,3,0,2,feedback,Hebat! Kamu berjaya menyelesaikan misi ba-bi-bu dengan baik.,0,0,0,0,1
+R563,replay,C3,P24_M2,2,0,1,tip,Cuba bayangkan bentuk huruf vokal itu seperti objek di sekeliling anda.,0,0,0,0,1
+R564,replay,C1,P16_M3,3,0,0,tip,Cuba bentuk huruf ba-bi-bu menggunakan doh mainan untuk lebih seronok.,0,0,0,0,1
+R565,replay,C3,P21_M3,3,2,4,tip,Cuba perhatikan warna pada kad suku kata untuk membantu kamu mengenalinya.,0,0,0,0,1
+R566,replay,C4,P16_M1,1,1,4,encouragement,"Jangan berputus asa, kita cuba lagi dengan lebih perlahan ya.",0,0,0,0,1
+R567,replay,C4,P09_M1,1,2,6,feedback,"Bagus, kamu sudah cuba yang terbaik hari ini!",0,0,0,0,1
+R568,replay,C3,P08_M3,3,0,1,tip,Cuba dengar bunyi suku kata dengan teliti sebelum memilih kad yang betul.,0,0,0,0,1
+R569,replay,C3,P19_M4,4,0,0,encouragement,"Teruskan usaha yang cemerlang ini, anda memang bijak!",0,0,0,0,1
+R570,replay,C3,P27_M2,2,0,1,tip,Cuba sebutkan bunyi vokal dengan kuat semasa mendengar untuk mengukuhkan ingatan anda.,0,0,0,0,1
+R571,replay,C1,P14_M4,4,0,2,feedback,Hebat! Kamu berjaya selesaikan misi ma-mi-mu dengan baik.,0,0,0,0,1
+R572,replay,C3,P11_M4,4,0,1,encouragement,"Teruskan usaha gigih kamu, kamu pasti boleh menjadi lebih mahir!",0,0,0,0,1
+R573,replay,C1,P03_M1,1,0,2,tip,Cuba sebut nama warna dengan kuat sambil melihat gambarnya.,0,0,0,0,1
+R574,replay,C4,P15_M1,1,3,4,encouragement,"Jangan berputus asa, kita cuba lagi dengan lebih perlahan ya.",0,0,0,0,1
+R575,replay,C1,P26_M3,3,0,2,encouragement,"Teruskan usaha gigih kamu, sedikit lagi pasti kamu lebih mahir!",0,0,0,0,1
+R576,replay,C2,P13_M1,1,5,5,encouragement,"Jangan berputus asa, kita cuba lagi perlahan-lahan ya sayang.",0,0,0,0,1
+R577,replay,C4,P06_M2,2,1,4,encouragement,"Jangan putus asa, kita cuba lagi perlahan-lahan ya.",0,0,0,0,1
+R578,replay,C1,P17_M1,1,2,5,encouragement,"Jangan berputus asa, mari kita cuba lagi dengan lebih tenang.",0,0,0,0,1
+R579,replay,C3,P16_M1,1,1,4,encouragement,"Jangan putus asa, kita cuba lagi perlahan-lahan ya.",0,0,0,0,1
+R580,replay,C3,P14_M1,1,6,8,tip,Cuba sentuh dan rasa objek berwarna untuk bantu anda ingat warnanya.,0,0,0,0,1
+R581,replay,C4,P23_M1,1,5,7,feedback,Terima kasih kerana mencuba Misi Warna hari ini.,0,0,0,0,1
+R582,replay,C3,P25_M3,3,0,1,encouragement,"Teruskan usaha yang cemerlang ini, anda semakin mahir setiap hari!",0,0,0,0,1
+R583,replay,C3,P25_M1,1,2,2,feedback,"Tahniah, kamu telah mencuba dengan sangat baik hari ini!",0,0,0,0,1
+R584,replay,C1,P14_M3,3,0,1,feedback,Hebat! Kamu berjaya selesaikan misi ini dengan sangat baik.,0,0,0,0,1
+R585,replay,C3,P13_M2,2,0,1,feedback,Hebat! Kamu berjaya mencari huruf vokal dengan sangat baik.,0,0,0,0,1
+R586,replay,C4,P13_M1,1,5,5,feedback,Terima kasih kerana mencuba Misi Warna hari ini.,0,0,0,0,1
+R587,replay,C3,P22_M4,4,0,2,encouragement,"Teruskan usaha gigih kamu, kamu semakin mahir setiap hari!",0,0,0,0,1
+R588,replay,C1,P09_M1,1,2,6,tip,Cuba gunakan kad berwarna terang untuk membantu kamu mengenal pasti warna dengan mudah.,0,0,0,0,1
+R589,replay,C4,P23_M1,1,5,7,encouragement,"Jangan berputus asa, kita cuba lagi dengan lebih perlahan nanti.",0,0,0,0,1
+R590,replay,C1,P07_M2,2,0,1,feedback,Hebat! Kamu berjaya menyelesaikan misi vokal dengan sangat baik.,0,0,0,0,1
+R591,replay,C1,P25_M1,1,2,2,tip,Cuba sebut warna dengan kuat sambil melihat gambar untuk lebih ingat.,0,0,0,0,1
+R592,replay,C3,P02_M2,2,0,11,encouragement,"Jangan berputus asa, anda pasti boleh melakukannya dengan lebih baik lagi.",0,0,0,0,1
+R593,replay,C3,P10_M2,2,0,4,encouragement,"Jangan risau, kita cuba lagi dengan lebih santai bersama-sama.",0,0,0,0,1
+R594,replay,C3,P19_M2,2,0,1,tip,Cuba dengar bunyi huruf dengan lebih teliti untuk membantu ingatan anda.,0,0,0,0,1
+R595,replay,C1,P02_M3,3,1,5,feedback,"Bagus, kamu sudah cuba yang terbaik hari ini!",0,0,0,0,1
+R596,replay,C1,P27_M3,3,0,0,encouragement,"Teruskan usaha cemerlang ini, anda semakin mahir membaca setiap hari.",1,0,0,0,0
+R597,replay,C2,P08_M1,1,3,4,encouragement,"Jangan berputus asa, kita cuba lagi perlahan-lahan bersama ya.",0,0,0,0,1
+R598,replay,C3,P17_M4,4,0,1,tip,Cuba sebut bunyi suku kata dengan kuat sambil mendengar untuk lebih faham.,0,0,0,0,1
+R599,replay,C3,P03_M1,1,0,2,encouragement,"Teruskan usaha yang cemerlang ini, kamu memang bijak!",0,0,0,0,1
+R600,replay,C1,P03_M2,2,0,2,tip,Cuba lihat gambar huruf sambil mendengar bunyinya berulang kali.,0,0,0,0,1
+R601,replay,C1,P05_M4,4,0,0,encouragement,"Teruskan usaha cemerlang ini, kamu memang bijak dan hebat!",0,0,0,0,1
+R602,replay,C1,P23_M4,4,0,3,encouragement,"Teruskan usaha gigih anda, anda semakin bijak setiap hari.",0,0,0,0,1
+R603,replay,C1,P28_M2,2,0,1,feedback,Hebat! Kamu berjaya selesaikan misi vokal dengan sangat baik.,0,0,0,0,1
+R604,replay,C1,P23_M2,2,0,10,encouragement,"Jangan putus asa, kita akan cuba lagi dengan lebih perlahan.",0,0,0,0,1
+R605,replay,C3,P10_M3,3,0,1,encouragement,"Teruskan usaha gigih kamu, kamu semakin mahir setiap hari!",0,0,0,0,1
+R606,replay,C3,P15_M1,1,3,4,feedback,Tahniah kerana sudah mencuba misi warna hari ini!,0,0,0,0,1
+R607,replay,C1,P06_M3,3,0,4,tip,Cuba sebut suku kata sambil melompat atau tepuk tangan mengikut rentak.,0,0,0,0,1
+R608,replay,C1,P14_M2,2,0,2,tip,Cuba sebut vokal sambil melompat atau menepuk tangan untuk lebih ingat.,0,0,0,0,1
+R609,replay,C3,P18_M2,2,0,3,feedback,Hebat! Kamu berjaya mencari semua huruf vokal dengan teliti.,0,0,0,0,1
+R610,replay,C1,P17_M3,3,0,3,tip,Cuba dengar bunyi suku kata dengan teliti sambil menyebutnya dengan kuat.,0,0,0,0,1
+R611,replay,C3,P16_M4,4,1,2,tip,Cuba sentuh dan gerakkan kepingan huruf dengan lebih perlahan untuk fokus bunyi.,0,0,0,0,1
+R612,replay,C1,P16_M3,3,0,0,encouragement,"Teruskan usaha cemerlang ini, kamu memang sangat bijak!",0,0,0,0,1
+R613,replay,C1,P23_M2,2,0,10,feedback,"Tahniah, awak sudah mencuba dengan sangat baik hari ini!",0,0,0,0,1
+R614,replay,C1,P12_M1,1,1,3,encouragement,"Jangan putus asa, teruskan usaha untuk misi seterusnya ya.",0,0,0,0,1
+R615,replay,C1,P06_M1,1,0,2,tip,Cuba sebut nama warna dengan kuat sambil menyentuh objek tersebut.,0,0,0,0,1
+R616,replay,C3,P20_M4,4,0,3,tip,Cuba sebutkan bunyi suku kata itu dengan kuat sambil menyentuh hurufnya.,0,0,0,0,1
+R617,replay,C1,P02_M1,1,1,5,tip,Cuba sentuh dan susun kad warna ini untuk lebih mudah ingat.,0,0,0,0,1
+R618,replay,C3,P12_M1,1,1,3,tip,Cuba perhatikan corak warna pada objek untuk membantu kamu memadankannya dengan tepat.,0,0,0,0,1
+R619,replay,C1,P04_M2,2,0,1,feedback,Hebat! Kamu berjaya menyelesaikan Misi Vokal dengan sangat baik.,0,0,0,0,1
+R620,replay,C1,P05_M3,3,0,0,tip,Cuba sebut suku kata dengan kuat sambil melihat gambar untuk lebih faham.,0,0,0,0,1
+R621,replay,C1,P04_M1,1,0,2,tip,Cuba sebut nama warna dengan kuat sambil menyentuh objek tersebut.,0,0,0,0,1
+R622,replay,C3,P22_M4,4,0,2,feedback,Hebat! Kamu berjaya menyusun huruf dengan sangat baik.,0,0,0,0,1
+R623,replay,C1,P24_M1,1,2,2,encouragement,"Teruskan usaha, anda semakin mahir mengenal warna dengan tepat.",0,0,0,0,1
+R624,replay,C2,P21_M3,3,2,4,encouragement,"Jangan putus asa, kita cuba lagi perlahan-lahan ya sayang.",0,0,0,0,1
+R625,replay,C3,P28_M3,3,2,1,encouragement,"Teruskan usaha, anda semakin mahir mengenal suku kata!",0,0,0,0,1
+R626,replay,C1,P08_M4,4,0,3,feedback,"Hebat, kamu berjaya selesaikan misi ma-mi-mu dengan baik!",0,0,0,0,1
+R627,replay,C1,P19_M4,4,0,0,encouragement,"Teruskan usaha gigih ini, kamu semakin mahir membaca setiap hari!",1,0,0,0,0
+R628,replay,C3,P11_M2,2,0,4,tip,Cuba sebut bunyi huruf vokal dengan kuat sambil melihat bentuk huruf tersebut.,0,0,0,0,1
+R629,replay,C1,P13_M1,1,5,5,tip,Cuba sebut warna dengan kuat sambil menyentuh objek berwarna itu.,0,0,0,0,1
+R630,replay,C3,P06_M4,4,0,3,feedback,"Hebat, anda berjaya menyusun semua suku kata dengan betul!",0,0,0,0,1
+R631,replay,C1,P12_M4,4,0,2,feedback,Hebat! Kamu berjaya menyebut ma-mi-mu dengan baik.,1,0,0,0,0
+R632,replay,C1,P28_M3,3,2,1,encouragement,"Jangan putus asa, teruskan usaha untuk misi seterusnya ya.",0,0,0,0,1
+R633,replay,C3,P17_M2,2,0,5,feedback,Hebat! Kamu berjaya mengenal pasti bunyi vokal dengan baik.,0,0,0,0,1
+R634,replay,C1,P04_M3,3,0,0,feedback,Hebat! Anda berjaya membaca semua suku kata dengan betul.,1,0,0,0,0
+R635,replay,C3,P25_M2,2,0,2,tip,Cuba sebut bunyi huruf vokal dengan kuat semasa melihat bentuk huruf tersebut.,0,0,0,0,1
+R636,replay,C3,P24_M4,4,0,1,encouragement,"Teruskan usaha yang cemerlang ini, kamu memang bijak!",0,0,0,0,1
+R637,replay,C3,P06_M4,4,0,3,encouragement,"Teruskan usaha gigih anda, anda semakin mahir mendengar bunyi suku kata.",0,0,0,0,1
+R638,replay,C1,P01_M4,4,0,3,feedback,Hebat! Kamu berjaya selesaikan misi ma-mi-mu dengan baik.,0,0,0,0,1
+R639,replay,C1,P09_M3,3,1,1,tip,Cuba padankan gambar objek dengan suku kata ba-bi-bu untuk lebih faham.,0,0,0,0,1
+R640,replay,C1,P24_M2,2,0,1,tip,Cuba padankan gambar dengan huruf untuk membantu ingatan visual kamu.,0,0,0,0,1
+R641,replay,C3,P09_M4,4,1,2,feedback,"Bagus, kamu berjaya menyusun hampir semua huruf dengan betul!",0,0,0,0,1
+R642,replay,C3,P20_M1,1,0,2,encouragement,"Teruskan usaha yang cemerlang ini, kamu memang sangat bijak!",0,0,0,0,1
+R643,replay,C3,P09_M4,4,1,2,tip,"Cuba lihat warna kepingan huruf yang berbeza untuk membezakan bunyi ma, mi, mu.",0,0,0,0,1
+R644,replay,C3,P03_M3,3,0,1,encouragement,"Teruskan usaha yang cemerlang ini, kamu memang sangat bijak.",0,0,0,0,1
+R645,replay,C3,P11_M1,1,2,5,feedback,"Bagus, kamu sudah cuba yang terbaik hari ini!",0,0,0,0,1
+R646,replay,C1,P14_M1,1,6,8,feedback,Terima kasih sudah mencuba Misi Warna hari ini.,0,0,0,0,1
+R647,replay,C2,P16_M1,1,1,4,feedback,"Bagus, kamu sudah mencuba dengan baik hari ini!",0,0,0,0,1
+R648,replay,C1,P03_M1,1,0,2,encouragement,"Teruskan usaha gigih, kamu semakin bijak setiap hari!",0,0,0,0,1
+R649,replay,C1,P25_M3,3,0,1,feedback,Hebat! Kamu berjaya menyebut ba-bi-bu dengan sangat baik.,1,0,0,0,0
+R650,replay,C3,P05_M4,4,0,0,encouragement,"Teruskan usaha cemerlang anda, anda sangat bijak hari ini!",0,0,0,0,1
+R651,replay,C1,P19_M2,2,0,1,feedback,Hebat! Kamu berjaya menyelesaikan misi vokal dengan sangat baik.,0,0,0,0,1
+R652,replay,C3,P17_M2,2,0,5,encouragement,"Jangan putus asa, mari kita cuba lagi dengan lebih yakin.",0,0,0,0,1
+R653,replay,C3,P25_M3,3,0,1,tip,Cuba sebutkan suku kata tersebut dengan kuat sambil melihat kad gambarnya.,0,0,0,0,1
+R654,replay,C3,P20_M2,2,0,1,feedback,"Hebat, kamu berjaya mengenal pasti huruf vokal dengan baik!",0,0,0,0,1
+R655,replay,C3,P27_M3,3,0,0,tip,Cuba dengar bunyi suku kata dengan lebih teliti untuk cabaran seterusnya.,0,0,0,1,0
+R656,replay,C4,P16_M1,1,1,4,tip,Cuba sentuh dan gerakkan objek warna itu untuk lebih mudah ingat.,0,0,0,0,1
+R657,replay,C2,P21_M3,3,2,4,feedback,"Bagus cuba lagi, Pelajar sudah buat yang terbaik!",0,0,0,0,1
+R658,replay,C1,P15_M1,1,3,4,tip,Cuba sebut nama warna dengan kuat sambil melihat gambar untuk lebih mudah ingat.,0,0,0,0,1
+R659,replay,C3,P24_M4,4,0,1,feedback,Hebat! Kamu berjaya menyusun huruf dengan sangat tepat.,0,0,0,0,1
+R660,replay,C3,P22_M3,3,0,2,encouragement,"Teruskan usaha gigih anda, anda semakin mahir setiap hari.",0,0,0,0,1
+R661,replay,C3,P16_M3,3,0,0,feedback,Hebat! Anda berjaya menjawab semua dengan tepat.,0,0,0,0,1
+R662,replay,C1,P22_M3,3,0,2,feedback,"Hebat, kamu berjaya mengenal pasti suku kata dengan baik!",0,0,0,0,1
+R663,replay,C3,P01_M2,2,1,0,encouragement,"Teruskan usaha gigih anda, anda pasti boleh melakukannya dengan lebih baik.",0,0,0,0,1
+R664,replay,C1,P16_M1,1,1,4,feedback,"Bagus, kamu sudah cuba yang terbaik hari ini!",0,0,0,0,1
+R665,replay,C1,P22_M3,3,0,2,encouragement,"Teruskan usaha gigih anda, anda semakin mahir membaca setiap hari.",1,0,0,0,0
+R666,replay,C1,P26_M1,1,2,3,feedback,"Bagus, anda sudah mencuba dengan baik hari ini!",0,0,0,0,1
+R667,replay,C1,P23_M3,3,0,3,tip,Cuba dengar bunyi suku kata berulang kali untuk lebih ingat.,0,0,0,0,1
+R668,replay,C1,P09_M4,4,1,2,feedback,"Bagus, anda berjaya melengkapkan misi ma-mi-mu dengan baik!",0,0,0,0,1
+R669,replay,C3,P21_M1,1,4,4,feedback,Tahniah kerana sudah mencuba Misi Warna hari ini!,0,0,0,0,1
+R670,replay,C4,P06_M2,2,1,4,feedback,"Bagus, kamu sudah cuba yang terbaik hari ini!",0,0,0,0,1
+R671,replay,C1,P28_M3,3,2,1,feedback,"Bagus, kamu sudah cuba yang terbaik hari ini!",0,0,0,0,1
+R672,replay,C3,P21_M3,3,2,4,encouragement,"Jangan berputus asa, kita cuba lagi perlahan-lahan supaya lebih mahir.",0,0,0,0,1
+R673,replay,C3,P09_M3,3,1,1,feedback,Bagus! Kamu berjaya mengenal pasti suku kata dengan baik.,0,0,0,0,1
+R674,replay,C4,P28_M1,1,5,5,tip,Cuba sentuh objek berwarna sambil mendengar nama warna tersebut dengan teliti.,0,0,0,0,1
+R675,replay,C1,P10_M4,4,0,3,encouragement,"Teruskan usaha gigih kamu, cikgu bangga dengan pencapaian hari ini.",0,0,0,0,1
+R676,replay,C3,P15_M3,3,0,2,encouragement,"Teruskan usaha gigih kamu, kamu pasti boleh menjadi lebih mahir!",0,0,0,0,1
+R677,replay,C3,P23_M2,2,0,10,tip,Cuba dengar bunyi huruf berulang kali untuk lebih mudah mengecamnya.,0,0,0,0,1
+R678,replay,C1,P24_M4,4,0,1,feedback,Hebat! Kamu berjaya selesaikan misi ma-mi-mu dengan baik.,0,0,0,0,1
+R679,replay,C3,P27_M4,4,1,0,feedback,"Bagus, kamu berjaya menyusun hampir semua huruf dengan tepat!",0,0,0,0,1
+R680,replay,C3,P08_M4,4,0,3,encouragement,"Teruskan usaha gigih kamu, kamu semakin mahir setiap hari!",0,0,0,0,1
+R681,replay,C1,P08_M1,1,3,4,encouragement,"Jangan putus asa, kita cuba lagi perlahan-lahan selepas ini ya.",0,0,0,0,1
+R682,replay,C3,P20_M2,2,0,1,tip,Cuba sebut bunyi huruf tersebut dengan kuat sambil melihat bentuknya.,0,0,0,0,1
+R683,replay,C3,P19_M2,2,0,1,feedback,Hebat! Anda berjaya mencari huruf vokal dengan tepat.,0,0,0,0,1
+R684,replay,C1,P18_M1,1,8,8,encouragement,"Jangan putus asa, kita cuba lagi dengan cara yang lebih mudah.",0,0,0,0,1
+R685,replay,C3,P18_M2,2,0,3,tip,Cuba bayangkan bentuk huruf vokal itu seperti objek di sekeliling kamu.,0,0,0,0,1
+R686,replay,C1,P04_M2,2,0,1,tip,Cuba sebut vokal sambil melompat untuk membantu ingatan otot anda.,0,0,0,0,1
+R687,replay,C3,P24_M2,2,0,1,feedback,Hebat! Kamu berjaya mencari huruf vokal dengan sangat baik.,0,0,0,0,1
+R688,replay,C3,P28_M1,1,5,5,encouragement,"Jangan putus asa, kita cuba lagi dengan lebih perlahan ya.",0,0,0,0,1
+R689,replay,C3,P23_M3,3,0,3,tip,Cuba sebutkan semula bunyi suku kata yang didengar untuk membantu ingatan anda.,0,0,0,0,1
+R690,replay,C1,P12_M3,3,1,1,encouragement,"Teruskan usaha, kamu semakin mahir mengenal pasti bunyi suku kata.",0,0,0,0,1
+R691,replay,C3,P15_M1,1,3,4,tip,Cuba sebut nama warna dengan kuat sambil melihat gambar objek tersebut.,0,0,0,0,1
+R692,replay,C1,P01_M1,1,1,2,feedback,"Bagus, kamu sudah cuba yang terbaik dalam Misi Warna!",0,0,0,0,1
+R693,replay,C4,P02_M3,3,1,5,encouragement,"Jangan putus asa, kita cuba lagi perlahan-lahan ya.",0,0,0,0,1
+R694,replay,C3,P10_M2,2,0,4,feedback,"Hebat, kamu berjaya mencari semua huruf vokal!",0,0,0,0,1
+R695,replay,C1,P08_M4,4,0,3,tip,Cuba dengar bunyi suku kata dengan lebih teliti sebelum menyebutnya.,0,0,0,0,1
+R696,replay,C3,P09_M3,3,1,1,tip,Cuba perhatikan warna kad suku kata untuk membantu ingatan visual anda.,0,0,0,0,1
+R697,replay,C3,P11_M3,3,0,2,encouragement,"Teruskan usaha yang baik ini, kamu semakin bijak setiap hari.",0,0,0,0,1
+R698,replay,C3,P21_M4,4,0,3,tip,Cuba lihat warna huruf dengan teliti untuk membantu kamu mengecam bunyi suku kata.,0,0,0,0,1
+R699,replay,C3,P24_M3,3,1,1,encouragement,"Jangan putus asa, teruskan usaha untuk misi seterusnya ya!",0,0,0,0,1
+R700,replay,C3,P07_M2,2,0,1,encouragement,"Teruskan usaha gigih anda, anda pasti boleh menjadi lebih mahir lagi.",0,0,0,0,1
+R701,replay,C3,P01_M4,4,0,3,encouragement,"Teruskan usaha gigih kamu, kamu semakin bijak setiap hari.",0,0,0,0,1
+R702,replay,C3,P25_M4,4,0,2,tip,Cuba sebutkan bunyi suku kata itu dengan kuat sambil melihat hurufnya.,0,0,0,0,1
+R703,replay,C3,P12_M3,3,1,1,encouragement,"Teruskan usaha gigih anda, anda semakin mahir setiap hari.",0,0,0,0,1
+R704,replay,C3,P02_M1,1,1,5,tip,Cuba gunakan objek sebenar di sekeliling untuk memadankan warna dengan lebih mudah.,0,0,0,0,1
+R705,replay,C3,P26_M1,1,2,3,encouragement,"Jangan berputus asa, teruskan usaha untuk menjadi lebih mahir.",0,0,0,0,1
+R706,replay,C1,P19_M1,1,1,3,feedback,"Bagus, kamu sudah berjaya mengenal pasti warna dengan baik!",0,0,0,0,1
+R707,replay,C1,P12_M3,3,1,1,feedback,"Bagus, kamu hampir berjaya membaca suku kata ini!",1,0,0,0,0
+R708,replay,C1,P12_M2,2,0,1,encouragement,"Teruskan usaha gigih ini, kamu semakin mahir setiap hari!",0,0,0,0,1
+R709,replay,C1,P16_M2,2,0,2,tip,Cuba sebut vokal sambil melompat atau melukis huruf di udara.,0,0,0,0,1
+R710,replay,C3,P01_M4,4,0,3,tip,Cuba sebut bunyi suku kata itu dengan kuat sambil melihat hurufnya.,0,0,0,0,1
+R711,replay,C3,P12_M1,1,1,3,encouragement,"Teruskan usaha, kamu pasti boleh jadi lebih hebat lagi!",0,0,0,0,1
+R712,replay,C1,P16_M1,1,1,4,encouragement,"Jangan putus asa, kita cuba lagi perlahan-lahan ya.",0,0,0,0,1
+R713,replay,C1,P03_M2,2,0,2,encouragement,"Teruskan usaha gigih, kamu semakin mahir setiap hari!",0,0,0,0,1
+R714,replay,C1,P26_M2,2,0,2,feedback,Hebat! Kamu berjaya menyelesaikan misi ini dengan baik.,0,0,0,0,1
+R715,replay,C3,P08_M3,3,0,1,feedback,Hebat! Anda berjaya mengenal pasti suku kata dengan baik.,0,0,0,0,1
+R716,replay,C1,P04_M1,1,0,2,encouragement,"Teruskan usaha gigih kamu, kamu semakin bijak setiap hari!",0,0,0,0,1
+R717,replay,C1,P23_M1,1,5,7,tip,Cuba dengar bunyi warna berulang kali untuk lebih mudah ingat.,0,0,0,0,1
+R718,replay,C3,P04_M1,1,0,2,tip,Cuba sebutkan nama warna dengan kuat sambil menyentuh objek tersebut.,0,0,0,0,1
+R719,replay,C3,P17_M4,4,0,1,encouragement,"Teruskan usaha yang cemerlang ini, kamu memang bijak!",0,0,0,0,1
+R720,replay,C1,P22_M4,4,0,2,encouragement,"Teruskan usaha gigih kamu, cikgu bangga dengan kemajuan ini!",0,0,0,0,1
+R721,replay,C3,P06_M4,4,0,3,tip,Cuba sebutkan bunyi suku kata itu dengan kuat sambil menyentuh kepingan hurufnya.,0,0,0,0,1
+R722,replay,C3,P24_M2,2,0,1,encouragement,"Teruskan usaha gigih anda, anda semakin mahir setiap hari!",0,0,0,0,1
+R723,replay,C3,P03_M1,1,0,2,feedback,Hebat! Kamu berjaya memadankan semua warna dengan betul.,0,0,0,0,1
+R724,replay,C1,P10_M1,1,3,3,feedback,"Bagus, kamu sudah mencuba dengan sangat baik hari ini!",0,0,0,0,1
+R725,replay,C1,P21_M1,1,4,4,tip,Cuba padankan warna dengan gambar objek sebenar untuk lebih jelas.,0,0,0,0,1
+R726,replay,C3,P21_M4,4,0,3,encouragement,"Teruskan usaha gigih kamu, kamu pasti boleh menjadi lebih hebat lagi!",0,0,0,0,1
+R727,replay,C1,P07_M2,2,0,1,encouragement,"Teruskan usaha gigih kamu, kamu pasti boleh menjadi lebih hebat lagi!",0,0,0,0,1
+R728,replay,C3,P15_M1,1,3,4,encouragement,"Jangan berputus asa, mari kita cuba lagi dengan lebih santai.",0,0,0,0,1
+R729,replay,C1,P18_M2,2,0,3,tip,Cuba gunakan kad gambar berwarna untuk membantu anda mengenal pasti bunyi vokal dengan lebih jelas.,0,0,0,0,1
+R730,replay,C3,P04_M3,3,0,0,tip,Cuba sebut suku kata tersebut dengan kuat sambil menyentuh kadnya.,0,0,0,0,1
+R731,replay,C3,P04_M2,2,0,1,tip,Cuba sebut bunyi vokal itu sambil melukis bentuk huruf di udara.,0,0,0,0,1
+R732,replay,C2,P23_M1,1,5,7,encouragement,"Jangan putus asa, kita cuba lagi perlahan-lahan bersama ya.",0,0,0,0,1
+R733,replay,C3,P06_M3,3,0,4,encouragement,"Teruskan usaha gigih anda, anda semakin mahir setiap hari.",0,0,0,0,1
+R734,replay,C3,P07_M3,3,0,0,encouragement,"Teruskan usaha yang cemerlang ini, anda memang bijak!",0,0,0,0,1
+R735,replay,C3,P21_M3,3,2,4,feedback,"Tahniah, kamu sudah berusaha dengan sangat baik hari ini!",0,0,0,0,1
+R736,replay,C3,P28_M3,3,2,1,tip,Cuba sebut suku kata dengan kuat sambil menyentuh kad huruf tersebut.,0,0,0,0,1
+R737,replay,C3,P18_M3,3,1,2,tip,Cuba perhatikan warna dan bentuk kad suku kata untuk lebih mudah ingat.,0,0,0,0,1
+R738,replay,C1,P11_M4,4,0,1,tip,Cuba sebut suku kata dengan kuat sambil melihat gambar objek yang bermula bunyi itu.,0,0,0,0,1
+R739,replay,C3,P19_M2,2,0,1,encouragement,"Teruskan usaha gigih anda, anda semakin mahir setiap hari!",0,0,0,0,1
+R740,replay,C1,P22_M1,1,2,2,feedback,"Bagus, kamu sudah mencuba dengan sangat baik!",0,0,0,0,1
+R741,replay,C3,P02_M2,2,0,11,tip,Cuba sentuh huruf timbul sambil mendengar bunyi vokal untuk lebih faham.,0,0,0,0,1
+R742,replay,C3,P07_M4,4,0,0,feedback,Hebat! Anda berjaya menyusun semua huruf dengan betul.,0,0,0,0,1
+R743,replay,C1,P09_M4,4,1,2,encouragement,"Teruskan usaha gigih anda, anda semakin mahir membaca suku kata.",1,0,0,0,0
+R744,replay,C1,P26_M1,1,2,3,encouragement,"Jangan berputus asa, teruskan usaha anda untuk menjadi lebih hebat.",0,0,0,0,1
+R745,replay,C3,P26_M2,2,0,2,tip,Cuba sebut bunyi huruf vokal itu dengan kuat semasa kamu melihatnya.,0,0,0,0,1
+R746,replay,C3,P26_M4,4,0,2,tip,Cuba sebutkan bunyi suku kata itu dengan kuat sambil melihat hurufnya.,0,0,0,0,1
+R747,replay,C1,P20_M1,1,0,2,tip,Cuba sebut warna dengan kuat sambil menyentuh objek berwarna di sekeliling anda.,0,0,0,0,1
+R748,replay,C3,P27_M3,3,0,0,feedback,Hebat! Anda berjaya menjawab semua dengan tepat.,0,0,0,0,1
+R749,replay,C1,P28_M3,3,2,1,tip,Cuba sebut suku kata dengan kuat sambil melompat mengikut irama.,0,0,0,0,1
+R750,replay,C1,P25_M4,4,0,2,encouragement,"Teruskan usaha gigih kamu, kamu semakin bijak setiap hari!",0,0,0,0,1
+R751,replay,C1,P07_M4,4,0,0,encouragement,"Teruskan usaha cemerlang ini, kamu memang bijak!",0,0,0,0,1
+R752,replay,C2,P11_M1,1,2,5,feedback,"Bagus, kamu sudah mencuba dengan baik hari ini!",0,0,0,0,1
+R753,replay,C3,P26_M1,1,2,3,tip,Cuba dengar bunyi warna sambil melihat gambar objek yang sepadan.,0,0,0,0,1
+R754,replay,C1,P03_M3,3,0,1,tip,Cuba lihat gambar sambil mendengar bunyi suku kata untuk lebih mudah ingat.,0,0,0,0,1
+R755,replay,C3,P10_M4,4,0,3,tip,Cuba perhatikan bentuk huruf dengan teliti sebelum menyusunnya dalam kotak.,0,0,0,0,1
+R756,replay,C3,P13_M3,3,0,2,feedback,"Tahniah, kamu berjaya mengenal pasti suku kata dengan baik!",0,0,0,0,1
